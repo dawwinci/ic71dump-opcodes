@@ -26,5 +26,16 @@ if "%~1"=="" (
     exit /b 1
 )
 
-"%PHP%" -c "%PHP_INI%" "%DUMPER%" %*
-endlocal & exit /b %ERRORLEVEL%
+set OPCODEDUMP_RUNTIME_CAPTURE=1
+set OPCODEDUMP_IC_REMAP_JUMPS=1
+set EXITCODE=0
+
+:dump_loop
+if "%~1"=="" goto dump_done
+"%PHP%" -c "%PHP_INI%" "%DUMPER%" "%~1"
+if errorlevel 1 set EXITCODE=%ERRORLEVEL%
+shift
+goto dump_loop
+
+:dump_done
+endlocal & exit /b %EXITCODE%

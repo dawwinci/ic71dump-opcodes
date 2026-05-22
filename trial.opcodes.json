@@ -1,0 +1,6037 @@
+{
+  "format": "ic71dump-ir-v1",
+  "source_file": "C:\\Users\\dev\\Desktop\\ic71dump-opcodes\\trial.php",
+  "summary": {
+      "op_array_count": 1,
+      "function_count": 0,
+      "closure_count": 0,
+      "class_count": 0
+  },
+  "entry": "main",
+  "op_arrays": {
+    "main": {
+      "id": "main",
+      "kind": "main",
+      "meta": {
+          "source": "runtime_capture",
+          "synthetic": false
+      },
+      "function_name": {
+          "type": "null",
+          "value": null
+      },
+      "filename": {
+          "type": "string",
+          "length": 63,
+          "repr": "'C:\\\\Users\\\\dev\\\\Desktop\\\\\\ic71dump-opcodes\\\\trial.php'",
+          "value": "C:\\Users\\dev\\Desktop\\ic71dump-opcodes\\trial.php"
+      },
+      "scope": {
+          "type": "null",
+          "value": null
+      },
+      "line_start": 1,
+      "line_end": 49,
+      "fn_flags": 0,
+      "fn_flags_decoded": {
+          "visibility": "none",
+          "is_static": false,
+          "is_abstract": false,
+          "is_final": false,
+          "is_ctor": false,
+          "is_dtor": false,
+          "is_deprecated": false,
+          "is_closure": false,
+          "is_generator": false,
+          "is_variadic": false,
+          "returns_reference": false,
+          "has_return_type": false
+      },
+      "num_args": 0,
+      "required_num_args": 0,
+      "arg_info": [],
+      "return_type_info": null,
+      "doc_comment": {
+          "type": "null",
+          "value": null
+      },
+      "vars": {
+          "type": "array",
+          "count": 9,
+          "value": [
+              {
+                  "type": "string",
+                  "length": 6,
+                  "repr": "'before'",
+                  "value": "before"
+              },
+              {
+                  "type": "string",
+                  "length": 7,
+                  "repr": "'dirname'",
+                  "value": "dirname"
+              },
+              {
+                  "type": "string",
+                  "length": 4,
+                  "repr": "'path'",
+                  "value": "path"
+              },
+              {
+                  "type": "string",
+                  "length": 11,
+                  "repr": "'allphpfiles'",
+                  "value": "allphpfiles"
+              },
+              {
+                  "type": "string",
+                  "length": 5,
+                  "repr": "'files'",
+                  "value": "files"
+              },
+              {
+                  "type": "string",
+                  "length": 4,
+                  "repr": "'file'",
+                  "value": "file"
+              },
+              {
+                  "type": "string",
+                  "length": 8,
+                  "repr": "'filename'",
+                  "value": "filename"
+              },
+              {
+                  "type": "string",
+                  "length": 5,
+                  "repr": "'after'",
+                  "value": "after"
+              },
+              {
+                  "type": "string",
+                  "length": 5,
+                  "repr": "'class'",
+                  "value": "class"
+              }
+          ]
+      },
+      "last_var": 9,
+      "T": 32,
+      "ioncube_jump_remap_enabled": true,
+      "ioncube_jump_remap_attempted": 12,
+      "ioncube_jump_remap_count": 10,
+      "ioncube_desc_words": {
+          "type": "array",
+          "count": 40,
+          "value": [
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": -1
+              },
+              {
+                  "type": "int",
+                  "value": 319154528
+              },
+              {
+                  "type": "int",
+                  "value": 1846976829
+              },
+              {
+                  "type": "int",
+                  "value": 319928416
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 82
+              },
+              {
+                  "type": "int",
+                  "value": 2
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 319215008
+              },
+              {
+                  "type": "int",
+                  "value": 319215012
+              },
+              {
+                  "type": "int",
+                  "value": 319215016
+              },
+              {
+                  "type": "int",
+                  "value": 319215020
+              },
+              {
+                  "type": "int",
+                  "value": 319190016
+              },
+              {
+                  "type": "int",
+                  "value": 1846976829
+              },
+              {
+                  "type": "int",
+                  "value": 16
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 319212032
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 32
+              },
+              {
+                  "type": "int",
+                  "value": 82
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 82
+              },
+              {
+                  "type": "int",
+                  "value": 1
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 320306048
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              },
+              {
+                  "type": "int",
+                  "value": 0
+              }
+          ]
+      },
+      "ioncube_jump_map_a": {
+          "type": "null",
+          "value": null
+      },
+      "ioncube_jump_map_b": {
+          "type": "null",
+          "value": null
+      },
+      "static_variables": {
+          "type": "null",
+          "value": null
+      },
+      "try_catch": [],
+      "live_range": [
+          {
+              "var": 529,
+              "start": 50,
+              "end": 66
+          },
+          {
+              "var": 673,
+              "start": 75,
+              "end": 80
+          }
+      ],
+      "literals": [
+        {
+            "index": 0,
+            "type": "string",
+            "length": 20,
+            "repr": "'get_declared_classes'",
+            "value": "get_declared_classes"
+        },
+        {
+            "index": 1,
+            "type": "string",
+            "length": 20,
+            "repr": "'get_declared_classes'",
+            "value": "get_declared_classes"
+        },
+        {
+            "index": 2,
+            "type": "string",
+            "length": 8,
+            "repr": "'readline'",
+            "value": "readline"
+        },
+        {
+            "index": 3,
+            "type": "string",
+            "length": 8,
+            "repr": "'readline'",
+            "value": "readline"
+        },
+        {
+            "index": 4,
+            "type": "string",
+            "length": 40,
+            "repr": "'Enter encrypted files directory or file:'",
+            "value": "Enter encrypted files directory or file:"
+        },
+        {
+            "index": 5,
+            "type": "null",
+            "value": null
+        },
+        {
+            "index": 6,
+            "type": "string",
+            "length": 4,
+            "repr": "'trim'",
+            "value": "trim"
+        },
+        {
+            "index": 7,
+            "type": "string",
+            "length": 4,
+            "repr": "'trim'",
+            "value": "trim"
+        },
+        {
+            "index": 8,
+            "type": "string",
+            "length": 0,
+            "repr": "''",
+            "value": ""
+        },
+        {
+            "index": 9,
+            "type": "string",
+            "length": 6,
+            "repr": "'is_dir'",
+            "value": "is_dir"
+        },
+        {
+            "index": 10,
+            "type": "string",
+            "length": 6,
+            "repr": "'is_dir'",
+            "value": "is_dir"
+        },
+        {
+            "index": 11,
+            "type": "string",
+            "length": 7,
+            "repr": "'is_file'",
+            "value": "is_file"
+        },
+        {
+            "index": 12,
+            "type": "string",
+            "length": 7,
+            "repr": "'is_file'",
+            "value": "is_file"
+        },
+        {
+            "index": 13,
+            "type": "string",
+            "length": 45,
+            "repr": "'Directory don\\'t exist! Use current directory!'",
+            "value": "Directory don't exist! Use current directory!"
+        },
+        {
+            "index": 14,
+            "type": "string",
+            "length": 7,
+            "repr": "'dirname'",
+            "value": "dirname"
+        },
+        {
+            "index": 15,
+            "type": "string",
+            "length": 7,
+            "repr": "'dirname'",
+            "value": "dirname"
+        },
+        {
+            "index": 16,
+            "type": "string",
+            "length": 63,
+            "repr": "'C:\\\\Users\\\\dev\\\\Desktop\\\\\\ic71dump-opcodes\\\\trial.php'",
+            "value": "C:\\Users\\dev\\Desktop\\ic71dump-opcodes\\trial.php"
+        },
+        {
+            "index": 17,
+            "type": "string",
+            "length": 7,
+            "repr": "'is_file'",
+            "value": "is_file"
+        },
+        {
+            "index": 18,
+            "type": "string",
+            "length": 7,
+            "repr": "'is_file'",
+            "value": "is_file"
+        },
+        {
+            "index": 19,
+            "type": "string",
+            "length": 6,
+            "repr": "'\\\\*.php'",
+            "value": "\\*.php"
+        },
+        {
+            "index": 20,
+            "type": "string",
+            "length": 4,
+            "repr": "'glob'",
+            "value": "glob"
+        },
+        {
+            "index": 21,
+            "type": "string",
+            "length": 4,
+            "repr": "'glob'",
+            "value": "glob"
+        },
+        {
+            "index": 22,
+            "type": "string",
+            "length": 15,
+            "repr": "'error_reporting'",
+            "value": "error_reporting"
+        },
+        {
+            "index": 23,
+            "type": "string",
+            "length": 15,
+            "repr": "'error_reporting'",
+            "value": "error_reporting"
+        },
+        {
+            "index": 24,
+            "type": "int",
+            "value": 0
+        },
+        {
+            "index": 25,
+            "type": "string",
+            "length": 8,
+            "repr": "'basename'",
+            "value": "basename"
+        },
+        {
+            "index": 26,
+            "type": "string",
+            "length": 8,
+            "repr": "'basename'",
+            "value": "basename"
+        },
+        {
+            "index": 27,
+            "type": "string",
+            "length": 4,
+            "repr": "'.php'",
+            "value": ".php"
+        },
+        {
+            "index": 28,
+            "type": "string",
+            "length": 6,
+            "repr": "'strpos'",
+            "value": "strpos"
+        },
+        {
+            "index": 29,
+            "type": "string",
+            "length": 6,
+            "repr": "'strpos'",
+            "value": "strpos"
+        },
+        {
+            "index": 30,
+            "type": "string",
+            "length": 17,
+            "repr": "'file_get_contents'",
+            "value": "file_get_contents"
+        },
+        {
+            "index": 31,
+            "type": "string",
+            "length": 17,
+            "repr": "'file_get_contents'",
+            "value": "file_get_contents"
+        },
+        {
+            "index": 32,
+            "type": "string",
+            "length": 16,
+            "repr": "'extension_loaded'",
+            "value": "extension_loaded"
+        },
+        {
+            "index": 33,
+            "type": "string",
+            "length": 20,
+            "repr": "'get_declared_classes'",
+            "value": "get_declared_classes"
+        },
+        {
+            "index": 34,
+            "type": "string",
+            "length": 20,
+            "repr": "'get_declared_classes'",
+            "value": "get_declared_classes"
+        },
+        {
+            "index": 35,
+            "type": "string",
+            "length": 10,
+            "repr": "'array_diff'",
+            "value": "array_diff"
+        },
+        {
+            "index": 36,
+            "type": "string",
+            "length": 10,
+            "repr": "'array_diff'",
+            "value": "array_diff"
+        },
+        {
+            "index": 37,
+            "type": "string",
+            "length": 15,
+            "repr": "'ReflectionClass'",
+            "value": "ReflectionClass"
+        },
+        {
+            "index": 38,
+            "type": "string",
+            "length": 15,
+            "repr": "'reflectionclass'",
+            "value": "reflectionclass"
+        },
+        {
+            "index": 39,
+            "type": "string",
+            "length": 6,
+            "repr": "'export'",
+            "value": "export"
+        },
+        {
+            "index": 40,
+            "type": "string",
+            "length": 6,
+            "repr": "'export'",
+            "value": "export"
+        },
+        {
+            "index": 41,
+            "type": "int",
+            "value": 1
+        }
+      ],
+      "opcodes": [
+        {
+            "index": 0,
+            "line": 2,
+            "lineno_raw": null,
+            "opcode": 59,
+            "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 20,
+                    "repr": "'get_declared_classes'",
+                    "value": "get_declared_classes"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 1,
+            "line": 2,
+            "lineno_raw": null,
+            "opcode": 131,
+            "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 192,
+                "var": 192,
+                "num": 192,
+                "opline_num": 192,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 2,
+            "line": 2,
+            "lineno_raw": null,
+            "opcode": 38,
+            "opcode_name": "ZEND_ASSIGN",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 48,
+                "var": 48,
+                "num": 48,
+                "opline_num": 48,
+                "cv_name": {
+                    "type": "string",
+                    "length": 6,
+                    "repr": "'before'",
+                    "value": "before"
+                }
+            },
+            "op2": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 272,
+                "var": 272,
+                "num": 272,
+                "opline_num": 272,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 1,
+                "var": 1,
+                "num": 1,
+                "opline_num": 1,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 3,
+            "line": 4,
+            "lineno_raw": null,
+            "opcode": 59,
+            "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+            "extended_value": 1,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 2,
+                "var": 2,
+                "num": 2,
+                "opline_num": 2,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 8,
+                    "repr": "'readline'",
+                    "value": "readline"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 4,
+            "line": 4,
+            "lineno_raw": null,
+            "opcode": 116,
+            "opcode_name": "ZEND_SEND_VAL_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 4,
+                "var": 4,
+                "num": 4,
+                "opline_num": 4,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 40,
+                    "repr": "'Enter encrypted files directory or file:'",
+                    "value": "Enter encrypted files directory or file:"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 1,
+                "var": 1,
+                "num": 1,
+                "opline_num": 1,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 48,
+                "var": 48,
+                "num": 48,
+                "opline_num": 48,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 5,
+            "line": 4,
+            "lineno_raw": null,
+            "opcode": 131,
+            "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 224,
+                "var": 224,
+                "num": 224,
+                "opline_num": 224,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 6,
+            "line": 4,
+            "lineno_raw": null,
+            "opcode": 38,
+            "opcode_name": "ZEND_ASSIGN",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 64,
+                "var": 64,
+                "num": 64,
+                "opline_num": 64,
+                "cv_name": {
+                    "type": "string",
+                    "length": 7,
+                    "repr": "'dirname'",
+                    "value": "dirname"
+                }
+            },
+            "op2": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 304,
+                "var": 304,
+                "num": 304,
+                "opline_num": 304,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 3,
+                "var": 3,
+                "num": 3,
+                "opline_num": 3,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 7,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 17,
+            "opcode_name": "ZEND_IS_EQUAL",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 64,
+                "var": 64,
+                "num": 64,
+                "opline_num": 64,
+                "cv_name": {
+                    "type": "string",
+                    "length": 7,
+                    "repr": "'dirname'",
+                    "value": "dirname"
+                }
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 5,
+                "var": 5,
+                "num": 5,
+                "opline_num": 5,
+                "cv_name": null,
+                "literal": {
+                    "type": "null",
+                    "value": null
+                }
+            },
+            "result": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 256,
+                "var": 256,
+                "num": 256,
+                "opline_num": 256,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 8,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 47,
+            "opcode_name": "ZEND_JMPNZ_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 256,
+                "var": 256,
+                "num": 256,
+                "opline_num": 256,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 14,
+                "var": 14,
+                "num": 14,
+                "opline_num": 14,
+                "cv_name": null,
+                "jump_target": 14,
+                "jump_target_raw": 14,
+                "jump_target_line_gap": -1,
+                "jump_target_source": "abs_ptr-opcodes_base",
+                "raw_u32": 319190408,
+                "ioncube_has_desc": true,
+                "ioncube_flag": 0,
+                "ioncube_key_byte": 75,
+                "ioncube_key_dword": 1687069150
+            },
+            "result": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 256,
+                "var": 256,
+                "num": 256,
+                "opline_num": 256,
+                "cv_name": null
+            },
+            "jump_targets_raw": [
+                14
+            ],
+            "jump_targets": [
+                14
+            ],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 9,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 59,
+            "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+            "extended_value": 1,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 6,
+                "var": 6,
+                "num": 6,
+                "opline_num": 6,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 4,
+                    "repr": "'trim'",
+                    "value": "trim"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 10,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 66,
+            "opcode_name": "ZEND_SEND_VAR_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 64,
+                "var": 64,
+                "num": 64,
+                "opline_num": 64,
+                "cv_name": {
+                    "type": "string",
+                    "length": 7,
+                    "repr": "'dirname'",
+                    "value": "dirname"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 1,
+                "var": 1,
+                "num": 1,
+                "opline_num": 1,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 48,
+                "var": 48,
+                "num": 48,
+                "opline_num": 48,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 11,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 131,
+            "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 272,
+                "var": 272,
+                "num": 272,
+                "opline_num": 272,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 12,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 17,
+            "opcode_name": "ZEND_IS_EQUAL",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 272,
+                "var": 272,
+                "num": 272,
+                "opline_num": 272,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 8,
+                "var": 8,
+                "num": 8,
+                "opline_num": 8,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 0,
+                    "repr": "''",
+                    "value": ""
+                }
+            },
+            "result": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 288,
+                "var": 288,
+                "num": 288,
+                "opline_num": 288,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 13,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 52,
+            "opcode_name": "ZEND_BOOL",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 288,
+                "var": 288,
+                "num": 288,
+                "opline_num": 288,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 256,
+                "var": 256,
+                "num": 256,
+                "opline_num": 256,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 14,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 47,
+            "opcode_name": "ZEND_JMPNZ_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 256,
+                "var": 256,
+                "num": 256,
+                "opline_num": 256,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 20,
+                "var": 20,
+                "num": 20,
+                "opline_num": 20,
+                "cv_name": null,
+                "jump_target": 20,
+                "jump_target_raw": 20,
+                "jump_target_line_gap": -1,
+                "jump_target_source": "abs_ptr-opcodes_base",
+                "raw_u32": 319190576,
+                "ioncube_has_desc": true,
+                "ioncube_flag": 0,
+                "ioncube_key_byte": 53,
+                "ioncube_key_dword": -1964868814
+            },
+            "result": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 256,
+                "var": 256,
+                "num": 256,
+                "opline_num": 256,
+                "cv_name": null
+            },
+            "jump_targets_raw": [
+                20
+            ],
+            "jump_targets": [
+                20
+            ],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 15,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 59,
+            "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+            "extended_value": 1,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 9,
+                "var": 9,
+                "num": 9,
+                "opline_num": 9,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 6,
+                    "repr": "'is_dir'",
+                    "value": "is_dir"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 16,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 66,
+            "opcode_name": "ZEND_SEND_VAR_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 64,
+                "var": 64,
+                "num": 64,
+                "opline_num": 64,
+                "cv_name": {
+                    "type": "string",
+                    "length": 7,
+                    "repr": "'dirname'",
+                    "value": "dirname"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 1,
+                "var": 1,
+                "num": 1,
+                "opline_num": 1,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 48,
+                "var": 48,
+                "num": 48,
+                "opline_num": 48,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 17,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 131,
+            "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 304,
+                "var": 304,
+                "num": 304,
+                "opline_num": 304,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 18,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 13,
+            "opcode_name": "ZEND_BOOL_NOT",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 304,
+                "var": 304,
+                "num": 304,
+                "opline_num": 304,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 320,
+                "var": 320,
+                "num": 320,
+                "opline_num": 320,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 19,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 52,
+            "opcode_name": "ZEND_BOOL",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 320,
+                "var": 320,
+                "num": 320,
+                "opline_num": 320,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 256,
+                "var": 256,
+                "num": 256,
+                "opline_num": 256,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 20,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 46,
+            "opcode_name": "ZEND_JMPZ_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 256,
+                "var": 256,
+                "num": 256,
+                "opline_num": 256,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 26,
+                "var": 26,
+                "num": 26,
+                "opline_num": 26,
+                "cv_name": null,
+                "jump_target": 26,
+                "jump_target_raw": 26,
+                "jump_target_line_gap": -1,
+                "jump_target_source": "abs_ptr-opcodes_base",
+                "raw_u32": 319190744,
+                "ioncube_has_desc": true,
+                "ioncube_flag": 0,
+                "ioncube_key_byte": 57,
+                "ioncube_key_dword": 771889293
+            },
+            "result": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 256,
+                "var": 256,
+                "num": 256,
+                "opline_num": 256,
+                "cv_name": null
+            },
+            "jump_targets_raw": [
+                26
+            ],
+            "jump_targets": [
+                26
+            ],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 21,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 59,
+            "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+            "extended_value": 1,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 11,
+                "var": 11,
+                "num": 11,
+                "opline_num": 11,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 7,
+                    "repr": "'is_file'",
+                    "value": "is_file"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 22,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 66,
+            "opcode_name": "ZEND_SEND_VAR_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 64,
+                "var": 64,
+                "num": 64,
+                "opline_num": 64,
+                "cv_name": {
+                    "type": "string",
+                    "length": 7,
+                    "repr": "'dirname'",
+                    "value": "dirname"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 1,
+                "var": 1,
+                "num": 1,
+                "opline_num": 1,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 48,
+                "var": 48,
+                "num": 48,
+                "opline_num": 48,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 23,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 131,
+            "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 336,
+                "var": 336,
+                "num": 336,
+                "opline_num": 336,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 24,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 13,
+            "opcode_name": "ZEND_BOOL_NOT",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 336,
+                "var": 336,
+                "num": 336,
+                "opline_num": 336,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 352,
+                "var": 352,
+                "num": 352,
+                "opline_num": 352,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 25,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 52,
+            "opcode_name": "ZEND_BOOL",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 352,
+                "var": 352,
+                "num": 352,
+                "opline_num": 352,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 256,
+                "var": 256,
+                "num": 256,
+                "opline_num": 256,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 26,
+            "line": 5,
+            "lineno_raw": null,
+            "opcode": 43,
+            "opcode_name": "ZEND_JMPZ",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 256,
+                "var": 256,
+                "num": 256,
+                "opline_num": 256,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 33,
+                "var": 33,
+                "num": 33,
+                "opline_num": 33,
+                "cv_name": null,
+                "jump_target": 33,
+                "jump_target_raw": 33,
+                "jump_target_line_gap": 33,
+                "jump_target_source": "ioncube_line_gap",
+                "raw_u32": 319190940,
+                "ioncube_has_desc": true,
+                "ioncube_flag": 0,
+                "ioncube_key_byte": 217,
+                "ioncube_key_dword": -538399952
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [
+                33
+            ],
+            "jump_targets": [
+                33
+            ],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 27,
+            "line": 7,
+            "lineno_raw": null,
+            "opcode": 40,
+            "opcode_name": "ZEND_ECHO",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 13,
+                "var": 13,
+                "num": 13,
+                "opline_num": 13,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 45,
+                    "repr": "'Directory don\\'t exist! Use current directory!'",
+                    "value": "Directory don't exist! Use current directory!"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 28,
+            "line": 8,
+            "lineno_raw": null,
+            "opcode": 59,
+            "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+            "extended_value": 1,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 14,
+                "var": 14,
+                "num": 14,
+                "opline_num": 14,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 7,
+                    "repr": "'dirname'",
+                    "value": "dirname"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 29,
+            "line": 8,
+            "lineno_raw": null,
+            "opcode": 116,
+            "opcode_name": "ZEND_SEND_VAL_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 16,
+                "var": 16,
+                "num": 16,
+                "opline_num": 16,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 63,
+                    "repr": "'C:\\\\Users\\\\dev\\\\Desktop\\\\\\ic71dump-opcodes\\\\trial.php'",
+                    "value": "C:\\Users\\dev\\Desktop\\ic71dump-opcodes\\trial.php"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 1,
+                "var": 1,
+                "num": 1,
+                "opline_num": 1,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 48,
+                "var": 48,
+                "num": 48,
+                "opline_num": 48,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 30,
+            "line": 8,
+            "lineno_raw": null,
+            "opcode": 131,
+            "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 368,
+                "var": 368,
+                "num": 368,
+                "opline_num": 368,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 31,
+            "line": 8,
+            "lineno_raw": null,
+            "opcode": 38,
+            "opcode_name": "ZEND_ASSIGN",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 80,
+                "var": 80,
+                "num": 80,
+                "opline_num": 80,
+                "cv_name": {
+                    "type": "string",
+                    "length": 4,
+                    "repr": "'path'",
+                    "value": "path"
+                }
+            },
+            "op2": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 448,
+                "var": 448,
+                "num": 448,
+                "opline_num": 448,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 12,
+                "var": 12,
+                "num": 12,
+                "opline_num": 12,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 32,
+            "line": 8,
+            "lineno_raw": null,
+            "opcode": 42,
+            "opcode_name": "ZEND_JMP",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 34,
+                "var": 34,
+                "num": 34,
+                "opline_num": 34,
+                "cv_name": null,
+                "jump_target": 34,
+                "jump_target_raw": 34,
+                "jump_target_line_gap": -1,
+                "jump_target_source": "abs_ptr-opcodes_base",
+                "raw_u32": 319190968,
+                "ioncube_has_desc": true,
+                "ioncube_flag": 0,
+                "ioncube_key_byte": 222,
+                "ioncube_key_dword": -487318598
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [
+                34
+            ],
+            "jump_targets": [
+                34
+            ],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 33,
+            "line": 12,
+            "lineno_raw": null,
+            "opcode": 38,
+            "opcode_name": "ZEND_ASSIGN",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 80,
+                "var": 80,
+                "num": 80,
+                "opline_num": 80,
+                "cv_name": {
+                    "type": "string",
+                    "length": 4,
+                    "repr": "'path'",
+                    "value": "path"
+                }
+            },
+            "op2": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 144,
+                "var": 144,
+                "num": 144,
+                "opline_num": 144,
+                "cv_name": {
+                    "type": "string",
+                    "length": 8,
+                    "repr": "'filename'",
+                    "value": "filename"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 13,
+                "var": 13,
+                "num": 13,
+                "opline_num": 13,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 34,
+            "line": 15,
+            "lineno_raw": null,
+            "opcode": 59,
+            "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+            "extended_value": 1,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 17,
+                "var": 17,
+                "num": 17,
+                "opline_num": 17,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 7,
+                    "repr": "'is_file'",
+                    "value": "is_file"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 35,
+            "line": 15,
+            "lineno_raw": null,
+            "opcode": 66,
+            "opcode_name": "ZEND_SEND_VAR_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 80,
+                "var": 80,
+                "num": 80,
+                "opline_num": 80,
+                "cv_name": {
+                    "type": "string",
+                    "length": 4,
+                    "repr": "'path'",
+                    "value": "path"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 1,
+                "var": 1,
+                "num": 1,
+                "opline_num": 1,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 48,
+                "var": 48,
+                "num": 48,
+                "opline_num": 48,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 36,
+            "line": 15,
+            "lineno_raw": null,
+            "opcode": 131,
+            "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 416,
+                "var": 416,
+                "num": 416,
+                "opline_num": 416,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 37,
+            "line": 15,
+            "lineno_raw": null,
+            "opcode": 43,
+            "opcode_name": "ZEND_JMPZ",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 416,
+                "var": 416,
+                "num": 416,
+                "opline_num": 416,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 40,
+                "var": 40,
+                "num": 40,
+                "opline_num": 40,
+                "cv_name": null,
+                "jump_target": 40,
+                "jump_target_raw": 40,
+                "jump_target_line_gap": 40,
+                "jump_target_source": "ioncube_line_gap",
+                "raw_u32": 319191136,
+                "ioncube_has_desc": true,
+                "ioncube_flag": 0,
+                "ioncube_key_byte": 181,
+                "ioncube_key_dword": -284081652
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [
+                40
+            ],
+            "jump_targets": [
+                40
+            ],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 38,
+            "line": 17,
+            "lineno_raw": null,
+            "opcode": 73,
+            "opcode_name": "ZEND_INCLUDE_OR_EVAL",
+            "extended_value": 16,
+            "extended_value_decoded": "require_once",
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 80,
+                "var": 80,
+                "num": 80,
+                "opline_num": 80,
+                "cv_name": {
+                    "type": "string",
+                    "length": 4,
+                    "repr": "'path'",
+                    "value": "path"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 15,
+                "var": 15,
+                "num": 15,
+                "opline_num": 15,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": true,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 39,
+            "line": 17,
+            "lineno_raw": null,
+            "opcode": 42,
+            "opcode_name": "ZEND_JMP",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 67,
+                "var": 67,
+                "num": 67,
+                "opline_num": 67,
+                "cv_name": null,
+                "jump_target": 67,
+                "jump_target_raw": 67,
+                "jump_target_line_gap": -1,
+                "jump_target_source": "abs_ptr-opcodes_base",
+                "raw_u32": 319191892,
+                "ioncube_has_desc": true,
+                "ioncube_flag": 0,
+                "ioncube_key_byte": 13,
+                "ioncube_key_dword": 85333560
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [
+                67
+            ],
+            "jump_targets": [
+                67
+            ],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 40,
+            "line": 21,
+            "lineno_raw": null,
+            "opcode": 8,
+            "opcode_name": "ZEND_CONCAT",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 80,
+                "var": 80,
+                "num": 80,
+                "opline_num": 80,
+                "cv_name": {
+                    "type": "string",
+                    "length": 4,
+                    "repr": "'path'",
+                    "value": "path"
+                }
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 19,
+                "var": 19,
+                "num": 19,
+                "opline_num": 19,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 6,
+                    "repr": "'\\\\*.php'",
+                    "value": "\\*.php"
+                }
+            },
+            "result": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 448,
+                "var": 448,
+                "num": 448,
+                "opline_num": 448,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 41,
+            "line": 21,
+            "lineno_raw": null,
+            "opcode": 38,
+            "opcode_name": "ZEND_ASSIGN",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 96,
+                "var": 96,
+                "num": 96,
+                "opline_num": 96,
+                "cv_name": {
+                    "type": "string",
+                    "length": 11,
+                    "repr": "'allphpfiles'",
+                    "value": "allphpfiles"
+                }
+            },
+            "op2": {
+                "type": 2,
+                "type_name": "IS_TMP_VAR",
+                "constant": 448,
+                "var": 448,
+                "num": 448,
+                "opline_num": 448,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 17,
+                "var": 17,
+                "num": 17,
+                "opline_num": 17,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 42,
+            "line": 22,
+            "lineno_raw": null,
+            "opcode": 59,
+            "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+            "extended_value": 1,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 20,
+                "var": 20,
+                "num": 20,
+                "opline_num": 20,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 4,
+                    "repr": "'glob'",
+                    "value": "glob"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 43,
+            "line": 22,
+            "lineno_raw": null,
+            "opcode": 66,
+            "opcode_name": "ZEND_SEND_VAR_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 96,
+                "var": 96,
+                "num": 96,
+                "opline_num": 96,
+                "cv_name": {
+                    "type": "string",
+                    "length": 11,
+                    "repr": "'allphpfiles'",
+                    "value": "allphpfiles"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 1,
+                "var": 1,
+                "num": 1,
+                "opline_num": 1,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 48,
+                "var": 48,
+                "num": 48,
+                "opline_num": 48,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 44,
+            "line": 22,
+            "lineno_raw": null,
+            "opcode": 131,
+            "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 480,
+                "var": 480,
+                "num": 480,
+                "opline_num": 480,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 45,
+            "line": 22,
+            "lineno_raw": null,
+            "opcode": 38,
+            "opcode_name": "ZEND_ASSIGN",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 112,
+                "var": 112,
+                "num": 112,
+                "opline_num": 112,
+                "cv_name": {
+                    "type": "string",
+                    "length": 5,
+                    "repr": "'files'",
+                    "value": "files"
+                }
+            },
+            "op2": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 560,
+                "var": 560,
+                "num": 560,
+                "opline_num": 560,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 19,
+                "var": 19,
+                "num": 19,
+                "opline_num": 19,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 46,
+            "line": 25,
+            "lineno_raw": null,
+            "opcode": 59,
+            "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+            "extended_value": 1,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 22,
+                "var": 22,
+                "num": 22,
+                "opline_num": 22,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 15,
+                    "repr": "'error_reporting'",
+                    "value": "error_reporting"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 47,
+            "line": 25,
+            "lineno_raw": null,
+            "opcode": 116,
+            "opcode_name": "ZEND_SEND_VAL_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 24,
+                "var": 24,
+                "num": 24,
+                "opline_num": 24,
+                "cv_name": null,
+                "literal": {
+                    "type": "int",
+                    "value": 0
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 1,
+                "var": 1,
+                "num": 1,
+                "opline_num": 1,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 48,
+                "var": 48,
+                "num": 48,
+                "opline_num": 48,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 48,
+            "line": 25,
+            "lineno_raw": null,
+            "opcode": 131,
+            "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 20,
+                "var": 20,
+                "num": 20,
+                "opline_num": 20,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 49,
+            "line": 27,
+            "lineno_raw": null,
+            "opcode": 77,
+            "opcode_name": "ZEND_FE_RESET_R",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 112,
+                "var": 112,
+                "num": 112,
+                "opline_num": 112,
+                "cv_name": {
+                    "type": "string",
+                    "length": 5,
+                    "repr": "'files'",
+                    "value": "files"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 66,
+                "var": 66,
+                "num": 66,
+                "opline_num": 66,
+                "cv_name": null,
+                "jump_target": 66,
+                "jump_target_raw": 66,
+                "jump_target_line_gap": -1,
+                "jump_target_source": "abs_ptr-opcodes_base",
+                "raw_u32": 319191864,
+                "ioncube_has_desc": true,
+                "ioncube_flag": 0,
+                "ioncube_key_byte": 175,
+                "ioncube_key_dword": 1442844857
+            },
+            "result": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 528,
+                "var": 528,
+                "num": 528,
+                "opline_num": 528,
+                "cv_name": null
+            },
+            "jump_targets_raw": [
+                66
+            ],
+            "jump_targets": [
+                66
+            ],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 50,
+            "line": 27,
+            "lineno_raw": null,
+            "opcode": 78,
+            "opcode_name": "ZEND_FE_FETCH_R",
+            "extended_value": 448,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 528,
+                "var": 528,
+                "num": 528,
+                "opline_num": 528,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 128,
+                "var": 128,
+                "num": 128,
+                "opline_num": 128,
+                "cv_name": {
+                    "type": "string",
+                    "length": 4,
+                    "repr": "'file'",
+                    "value": "file"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [
+                66
+            ],
+            "jump_targets": [
+                66
+            ],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 51,
+            "line": 28,
+            "lineno_raw": null,
+            "opcode": 59,
+            "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+            "extended_value": 2,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 25,
+                "var": 25,
+                "num": 25,
+                "opline_num": 25,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 8,
+                    "repr": "'basename'",
+                    "value": "basename"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 52,
+            "line": 28,
+            "lineno_raw": null,
+            "opcode": 66,
+            "opcode_name": "ZEND_SEND_VAR_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 128,
+                "var": 128,
+                "num": 128,
+                "opline_num": 128,
+                "cv_name": {
+                    "type": "string",
+                    "length": 4,
+                    "repr": "'file'",
+                    "value": "file"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 1,
+                "var": 1,
+                "num": 1,
+                "opline_num": 1,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 48,
+                "var": 48,
+                "num": 48,
+                "opline_num": 48,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 53,
+            "line": 28,
+            "lineno_raw": null,
+            "opcode": 116,
+            "opcode_name": "ZEND_SEND_VAL_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 27,
+                "var": 27,
+                "num": 27,
+                "opline_num": 27,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 4,
+                    "repr": "'.php'",
+                    "value": ".php"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 2,
+                "var": 2,
+                "num": 2,
+                "opline_num": 2,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 64,
+                "var": 64,
+                "num": 64,
+                "opline_num": 64,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 54,
+            "line": 28,
+            "lineno_raw": null,
+            "opcode": 131,
+            "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 544,
+                "var": 544,
+                "num": 544,
+                "opline_num": 544,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 55,
+            "line": 28,
+            "lineno_raw": null,
+            "opcode": 38,
+            "opcode_name": "ZEND_ASSIGN",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 144,
+                "var": 144,
+                "num": 144,
+                "opline_num": 144,
+                "cv_name": {
+                    "type": "string",
+                    "length": 8,
+                    "repr": "'filename'",
+                    "value": "filename"
+                }
+            },
+            "op2": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 624,
+                "var": 624,
+                "num": 624,
+                "opline_num": 624,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 23,
+                "var": 23,
+                "num": 23,
+                "opline_num": 23,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 56,
+            "line": 30,
+            "lineno_raw": null,
+            "opcode": 59,
+            "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+            "extended_value": 2,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 28,
+                "var": 28,
+                "num": 28,
+                "opline_num": 28,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 6,
+                    "repr": "'strpos'",
+                    "value": "strpos"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 57,
+            "line": 30,
+            "lineno_raw": null,
+            "opcode": 59,
+            "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+            "extended_value": 1,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 30,
+                "var": 30,
+                "num": 30,
+                "opline_num": 30,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 17,
+                    "repr": "'file_get_contents'",
+                    "value": "file_get_contents"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 58,
+            "line": 30,
+            "lineno_raw": null,
+            "opcode": 66,
+            "opcode_name": "ZEND_SEND_VAR_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 128,
+                "var": 128,
+                "num": 128,
+                "opline_num": 128,
+                "cv_name": {
+                    "type": "string",
+                    "length": 4,
+                    "repr": "'file'",
+                    "value": "file"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 1,
+                "var": 1,
+                "num": 1,
+                "opline_num": 1,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 48,
+                "var": 48,
+                "num": 48,
+                "opline_num": 48,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 59,
+            "line": 30,
+            "lineno_raw": null,
+            "opcode": 131,
+            "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 576,
+                "var": 576,
+                "num": 576,
+                "opline_num": 576,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 60,
+            "line": 30,
+            "lineno_raw": null,
+            "opcode": 50,
+            "opcode_name": "ZEND_SEND_VAR_NO_REF_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 576,
+                "var": 576,
+                "num": 576,
+                "opline_num": 576,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 1,
+                "var": 1,
+                "num": 1,
+                "opline_num": 1,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 48,
+                "var": 48,
+                "num": 48,
+                "opline_num": 48,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 61,
+            "line": 30,
+            "lineno_raw": null,
+            "opcode": 116,
+            "opcode_name": "ZEND_SEND_VAL_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 32,
+                "var": 32,
+                "num": 32,
+                "opline_num": 32,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 16,
+                    "repr": "'extension_loaded'",
+                    "value": "extension_loaded"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 2,
+                "var": 2,
+                "num": 2,
+                "opline_num": 2,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 64,
+                "var": 64,
+                "num": 64,
+                "opline_num": 64,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 62,
+            "line": 30,
+            "lineno_raw": null,
+            "opcode": 131,
+            "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 592,
+                "var": 592,
+                "num": 592,
+                "opline_num": 592,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 63,
+            "line": 30,
+            "lineno_raw": null,
+            "opcode": 43,
+            "opcode_name": "ZEND_JMPZ",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 592,
+                "var": 592,
+                "num": 592,
+                "opline_num": 592,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 67,
+                "var": 67,
+                "num": 67,
+                "opline_num": 67,
+                "cv_name": null,
+                "jump_target": 67,
+                "jump_target_raw": 65,
+                "jump_target_line_gap": 67,
+                "jump_target_source": "ioncube_line_gap",
+                "raw_u32": 319191836,
+                "ioncube_has_desc": true,
+                "ioncube_flag": 0,
+                "ioncube_key_byte": 192,
+                "ioncube_key_dword": -1611511177
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [
+                65
+            ],
+            "jump_targets": [
+                67
+            ],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 64,
+            "line": 32,
+            "lineno_raw": null,
+            "opcode": 73,
+            "opcode_name": "ZEND_INCLUDE_OR_EVAL",
+            "extended_value": 16,
+            "extended_value_decoded": "require_once",
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 128,
+                "var": 128,
+                "num": 128,
+                "opline_num": 128,
+                "cv_name": {
+                    "type": "string",
+                    "length": 4,
+                    "repr": "'file'",
+                    "value": "file"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 26,
+                "var": 26,
+                "num": 26,
+                "opline_num": 26,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": true,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 65,
+            "line": 32,
+            "lineno_raw": null,
+            "opcode": 42,
+            "opcode_name": "ZEND_JMP",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 50,
+                "var": 50,
+                "num": 50,
+                "opline_num": 50,
+                "cv_name": null,
+                "jump_target": 50,
+                "jump_target_raw": 50,
+                "jump_target_line_gap": -1,
+                "jump_target_source": "abs_ptr-opcodes_base",
+                "raw_u32": 319191416,
+                "ioncube_has_desc": true,
+                "ioncube_flag": 0,
+                "ioncube_key_byte": 0,
+                "ioncube_key_dword": -823162936
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [
+                50
+            ],
+            "jump_targets": [
+                50
+            ],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 66,
+            "line": 32,
+            "lineno_raw": null,
+            "opcode": 127,
+            "opcode_name": "ZEND_FE_FREE",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 528,
+                "var": 528,
+                "num": 528,
+                "opline_num": 528,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 67,
+            "line": 41,
+            "lineno_raw": null,
+            "opcode": 59,
+            "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 33,
+                "var": 33,
+                "num": 33,
+                "opline_num": 33,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 20,
+                    "repr": "'get_declared_classes'",
+                    "value": "get_declared_classes"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 68,
+            "line": 41,
+            "lineno_raw": null,
+            "opcode": 131,
+            "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 624,
+                "var": 624,
+                "num": 624,
+                "opline_num": 624,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 69,
+            "line": 41,
+            "lineno_raw": null,
+            "opcode": 38,
+            "opcode_name": "ZEND_ASSIGN",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 160,
+                "var": 160,
+                "num": 160,
+                "opline_num": 160,
+                "cv_name": {
+                    "type": "string",
+                    "length": 5,
+                    "repr": "'after'",
+                    "value": "after"
+                }
+            },
+            "op2": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 192,
+                "var": 192,
+                "num": 192,
+                "opline_num": 192,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 28,
+                "var": 28,
+                "num": 28,
+                "opline_num": 28,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 70,
+            "line": 42,
+            "lineno_raw": null,
+            "opcode": 59,
+            "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+            "extended_value": 2,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 35,
+                "var": 35,
+                "num": 35,
+                "opline_num": 35,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 10,
+                    "repr": "'array_diff'",
+                    "value": "array_diff"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 71,
+            "line": 42,
+            "lineno_raw": null,
+            "opcode": 66,
+            "opcode_name": "ZEND_SEND_VAR_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 160,
+                "var": 160,
+                "num": 160,
+                "opline_num": 160,
+                "cv_name": {
+                    "type": "string",
+                    "length": 5,
+                    "repr": "'after'",
+                    "value": "after"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 1,
+                "var": 1,
+                "num": 1,
+                "opline_num": 1,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 48,
+                "var": 48,
+                "num": 48,
+                "opline_num": 48,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 72,
+            "line": 42,
+            "lineno_raw": null,
+            "opcode": 66,
+            "opcode_name": "ZEND_SEND_VAR_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 48,
+                "var": 48,
+                "num": 48,
+                "opline_num": 48,
+                "cv_name": {
+                    "type": "string",
+                    "length": 6,
+                    "repr": "'before'",
+                    "value": "before"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 2,
+                "var": 2,
+                "num": 2,
+                "opline_num": 2,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 64,
+                "var": 64,
+                "num": 64,
+                "opline_num": 64,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 73,
+            "line": 42,
+            "lineno_raw": null,
+            "opcode": 131,
+            "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 656,
+                "var": 656,
+                "num": 656,
+                "opline_num": 656,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 74,
+            "line": 42,
+            "lineno_raw": null,
+            "opcode": 77,
+            "opcode_name": "ZEND_FE_RESET_R",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 656,
+                "var": 656,
+                "num": 656,
+                "opline_num": 656,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 80,
+                "var": 80,
+                "num": 80,
+                "opline_num": 80,
+                "cv_name": null,
+                "jump_target": 80,
+                "jump_target_raw": 80,
+                "jump_target_line_gap": -1,
+                "jump_target_source": "abs_ptr-opcodes_base",
+                "raw_u32": 319192256,
+                "ioncube_has_desc": true,
+                "ioncube_flag": 0,
+                "ioncube_key_byte": 118,
+                "ioncube_key_dword": 58895254
+            },
+            "result": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 672,
+                "var": 672,
+                "num": 672,
+                "opline_num": 672,
+                "cv_name": null
+            },
+            "jump_targets_raw": [
+                80
+            ],
+            "jump_targets": [
+                80
+            ],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 75,
+            "line": 42,
+            "lineno_raw": null,
+            "opcode": 78,
+            "opcode_name": "ZEND_FE_FETCH_R",
+            "extended_value": 140,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 672,
+                "var": 672,
+                "num": 672,
+                "opline_num": 672,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 176,
+                "var": 176,
+                "num": 176,
+                "opline_num": 176,
+                "cv_name": {
+                    "type": "string",
+                    "length": 5,
+                    "repr": "'class'",
+                    "value": "class"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [
+                80
+            ],
+            "jump_targets": [
+                80
+            ],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 76,
+            "line": 44,
+            "lineno_raw": null,
+            "opcode": 113,
+            "opcode_name": "ZEND_INIT_STATIC_METHOD_CALL",
+            "extended_value": 1,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 37,
+                "var": 37,
+                "num": 37,
+                "opline_num": 37,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 15,
+                    "repr": "'ReflectionClass'",
+                    "value": "ReflectionClass"
+                }
+            },
+            "op2": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 39,
+                "var": 39,
+                "num": 39,
+                "opline_num": 39,
+                "cv_name": null,
+                "literal": {
+                    "type": "string",
+                    "length": 6,
+                    "repr": "'export'",
+                    "value": "export"
+                }
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 77,
+            "line": 44,
+            "lineno_raw": null,
+            "opcode": 66,
+            "opcode_name": "ZEND_SEND_VAR_EX",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 16,
+                "type_name": "IS_CV",
+                "constant": 176,
+                "var": 176,
+                "num": 176,
+                "opline_num": 176,
+                "cv_name": {
+                    "type": "string",
+                    "length": 5,
+                    "repr": "'class'",
+                    "value": "class"
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 1,
+                "var": 1,
+                "num": 1,
+                "opline_num": 1,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 48,
+                "var": 48,
+                "num": 48,
+                "opline_num": 48,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 78,
+            "line": 44,
+            "lineno_raw": null,
+            "opcode": 60,
+            "opcode_name": "ZEND_DO_FCALL",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 31,
+                "var": 31,
+                "num": 31,
+                "opline_num": 31,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": true,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 79,
+            "line": 44,
+            "lineno_raw": null,
+            "opcode": 42,
+            "opcode_name": "ZEND_JMP",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 75,
+                "var": 75,
+                "num": 75,
+                "opline_num": 75,
+                "cv_name": null,
+                "jump_target": 75,
+                "jump_target_raw": 75,
+                "jump_target_line_gap": -1,
+                "jump_target_source": "abs_ptr-opcodes_base",
+                "raw_u32": 319192116,
+                "ioncube_has_desc": true,
+                "ioncube_flag": 0,
+                "ioncube_key_byte": 150,
+                "ioncube_key_dword": 1496118622
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [
+                75
+            ],
+            "jump_targets": [
+                75
+            ],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 80,
+            "line": 44,
+            "lineno_raw": null,
+            "opcode": 127,
+            "opcode_name": "ZEND_FE_FREE",
+            "extended_value": 0,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 4,
+                "type_name": "IS_VAR",
+                "constant": 672,
+                "var": 672,
+                "num": 672,
+                "opline_num": 672,
+                "cv_name": null
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        },
+        {
+            "index": 81,
+            "line": 49,
+            "lineno_raw": null,
+            "opcode": 62,
+            "opcode_name": "ZEND_RETURN",
+            "extended_value": -1,
+            "extended_value_decoded": null,
+            "op1": {
+                "type": 1,
+                "type_name": "IS_CONST",
+                "constant": 41,
+                "var": 41,
+                "num": 41,
+                "opline_num": 41,
+                "cv_name": null,
+                "literal": {
+                    "type": "int",
+                    "value": 1
+                }
+            },
+            "op2": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "result": {
+                "type": 8,
+                "type_name": "IS_UNUSED",
+                "constant": 0,
+                "var": 0,
+                "num": 0,
+                "opline_num": 0,
+                "cv_name": null
+            },
+            "jump_targets_raw": [],
+            "jump_targets": [],
+            "is_call": false,
+            "is_include_or_eval": false,
+            "is_lambda_declare": false
+        }
+      ],
+      "cfg": {
+          "blocks": [
+              {
+                  "id": "B0",
+                  "start": 0,
+                  "end": 8
+              },
+              {
+                  "id": "B1",
+                  "start": 9,
+                  "end": 13
+              },
+              {
+                  "id": "B2",
+                  "start": 14,
+                  "end": 14
+              },
+              {
+                  "id": "B3",
+                  "start": 15,
+                  "end": 19
+              },
+              {
+                  "id": "B4",
+                  "start": 20,
+                  "end": 20
+              },
+              {
+                  "id": "B5",
+                  "start": 21,
+                  "end": 25
+              },
+              {
+                  "id": "B6",
+                  "start": 26,
+                  "end": 26
+              },
+              {
+                  "id": "B7",
+                  "start": 27,
+                  "end": 32
+              },
+              {
+                  "id": "B8",
+                  "start": 33,
+                  "end": 33
+              },
+              {
+                  "id": "B9",
+                  "start": 34,
+                  "end": 37
+              },
+              {
+                  "id": "B10",
+                  "start": 38,
+                  "end": 39
+              },
+              {
+                  "id": "B11",
+                  "start": 40,
+                  "end": 49
+              },
+              {
+                  "id": "B12",
+                  "start": 50,
+                  "end": 50
+              },
+              {
+                  "id": "B13",
+                  "start": 51,
+                  "end": 63
+              },
+              {
+                  "id": "B14",
+                  "start": 64,
+                  "end": 65
+              },
+              {
+                  "id": "B15",
+                  "start": 66,
+                  "end": 66
+              },
+              {
+                  "id": "B16",
+                  "start": 67,
+                  "end": 74
+              },
+              {
+                  "id": "B17",
+                  "start": 75,
+                  "end": 75
+              },
+              {
+                  "id": "B18",
+                  "start": 76,
+                  "end": 79
+              },
+              {
+                  "id": "B19",
+                  "start": 80,
+                  "end": 81
+              }
+          ],
+          "edges": [
+              {
+                  "from": "B0",
+                  "to": "B2",
+                  "kind": "jump"
+              },
+              {
+                  "from": "B0",
+                  "to": "B1",
+                  "kind": "fallthrough"
+              },
+              {
+                  "from": "B1",
+                  "to": "B2",
+                  "kind": "fallthrough"
+              },
+              {
+                  "from": "B2",
+                  "to": "B4",
+                  "kind": "jump"
+              },
+              {
+                  "from": "B2",
+                  "to": "B3",
+                  "kind": "fallthrough"
+              },
+              {
+                  "from": "B3",
+                  "to": "B4",
+                  "kind": "fallthrough"
+              },
+              {
+                  "from": "B4",
+                  "to": "B6",
+                  "kind": "jump"
+              },
+              {
+                  "from": "B4",
+                  "to": "B5",
+                  "kind": "fallthrough"
+              },
+              {
+                  "from": "B5",
+                  "to": "B6",
+                  "kind": "fallthrough"
+              },
+              {
+                  "from": "B6",
+                  "to": "B8",
+                  "kind": "jump"
+              },
+              {
+                  "from": "B6",
+                  "to": "B7",
+                  "kind": "fallthrough"
+              },
+              {
+                  "from": "B7",
+                  "to": "B9",
+                  "kind": "jump"
+              },
+              {
+                  "from": "B8",
+                  "to": "B9",
+                  "kind": "fallthrough"
+              },
+              {
+                  "from": "B9",
+                  "to": "B11",
+                  "kind": "jump"
+              },
+              {
+                  "from": "B9",
+                  "to": "B10",
+                  "kind": "fallthrough"
+              },
+              {
+                  "from": "B10",
+                  "to": "B16",
+                  "kind": "jump"
+              },
+              {
+                  "from": "B11",
+                  "to": "B15",
+                  "kind": "jump"
+              },
+              {
+                  "from": "B11",
+                  "to": "B12",
+                  "kind": "fallthrough"
+              },
+              {
+                  "from": "B12",
+                  "to": "B15",
+                  "kind": "jump"
+              },
+              {
+                  "from": "B12",
+                  "to": "B13",
+                  "kind": "fallthrough"
+              },
+              {
+                  "from": "B13",
+                  "to": "B16",
+                  "kind": "jump"
+              },
+              {
+                  "from": "B13",
+                  "to": "B14",
+                  "kind": "fallthrough"
+              },
+              {
+                  "from": "B14",
+                  "to": "B12",
+                  "kind": "jump"
+              },
+              {
+                  "from": "B15",
+                  "to": "B16",
+                  "kind": "fallthrough"
+              },
+              {
+                  "from": "B16",
+                  "to": "B19",
+                  "kind": "jump"
+              },
+              {
+                  "from": "B16",
+                  "to": "B17",
+                  "kind": "fallthrough"
+              },
+              {
+                  "from": "B17",
+                  "to": "B19",
+                  "kind": "jump"
+              },
+              {
+                  "from": "B17",
+                  "to": "B18",
+                  "kind": "fallthrough"
+              },
+              {
+                  "from": "B18",
+                  "to": "B17",
+                  "kind": "jump"
+              }
+          ]
+      },
+      "analysis": {
+          "opcode_stats": {
+              "ZEND_ASSIGN": 8,
+              "ZEND_BOOL": 3,
+              "ZEND_BOOL_NOT": 2,
+              "ZEND_CONCAT": 1,
+              "ZEND_DO_FCALL": 1,
+              "ZEND_DO_FCALL_BY_NAME": 14,
+              "ZEND_ECHO": 1,
+              "ZEND_FE_FETCH_R": 2,
+              "ZEND_FE_FREE": 2,
+              "ZEND_FE_RESET_R": 2,
+              "ZEND_INCLUDE_OR_EVAL": 2,
+              "ZEND_INIT_FCALL_BY_NAME": 14,
+              "ZEND_INIT_STATIC_METHOD_CALL": 1,
+              "ZEND_IS_EQUAL": 2,
+              "ZEND_JMP": 4,
+              "ZEND_JMPNZ_EX": 2,
+              "ZEND_JMPZ": 3,
+              "ZEND_JMPZ_EX": 1,
+              "ZEND_RETURN": 1,
+              "ZEND_SEND_VAL_EX": 5,
+              "ZEND_SEND_VAR_EX": 10,
+              "ZEND_SEND_VAR_NO_REF_EX": 1
+          },
+          "literal_xrefs": {
+              "0": [
+                  {
+                      "opcode_index": 0,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "operand": "op2"
+                  }
+              ],
+              "2": [
+                  {
+                      "opcode_index": 3,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "operand": "op2"
+                  }
+              ],
+              "4": [
+                  {
+                      "opcode_index": 4,
+                      "opcode_name": "ZEND_SEND_VAL_EX",
+                      "operand": "op1"
+                  }
+              ],
+              "6": [
+                  {
+                      "opcode_index": 9,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "operand": "op2"
+                  }
+              ],
+              "8": [
+                  {
+                      "opcode_index": 12,
+                      "opcode_name": "ZEND_IS_EQUAL",
+                      "operand": "op2"
+                  }
+              ],
+              "9": [
+                  {
+                      "opcode_index": 15,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "operand": "op2"
+                  }
+              ],
+              "11": [
+                  {
+                      "opcode_index": 21,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "operand": "op2"
+                  }
+              ],
+              "13": [
+                  {
+                      "opcode_index": 27,
+                      "opcode_name": "ZEND_ECHO",
+                      "operand": "op1"
+                  }
+              ],
+              "14": [
+                  {
+                      "opcode_index": 28,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "operand": "op2"
+                  }
+              ],
+              "16": [
+                  {
+                      "opcode_index": 29,
+                      "opcode_name": "ZEND_SEND_VAL_EX",
+                      "operand": "op1"
+                  }
+              ],
+              "17": [
+                  {
+                      "opcode_index": 34,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "operand": "op2"
+                  }
+              ],
+              "19": [
+                  {
+                      "opcode_index": 40,
+                      "opcode_name": "ZEND_CONCAT",
+                      "operand": "op2"
+                  }
+              ],
+              "20": [
+                  {
+                      "opcode_index": 42,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "operand": "op2"
+                  }
+              ],
+              "22": [
+                  {
+                      "opcode_index": 46,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "operand": "op2"
+                  }
+              ],
+              "24": [
+                  {
+                      "opcode_index": 47,
+                      "opcode_name": "ZEND_SEND_VAL_EX",
+                      "operand": "op1"
+                  }
+              ],
+              "25": [
+                  {
+                      "opcode_index": 51,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "operand": "op2"
+                  }
+              ],
+              "27": [
+                  {
+                      "opcode_index": 53,
+                      "opcode_name": "ZEND_SEND_VAL_EX",
+                      "operand": "op1"
+                  }
+              ],
+              "28": [
+                  {
+                      "opcode_index": 56,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "operand": "op2"
+                  }
+              ],
+              "30": [
+                  {
+                      "opcode_index": 57,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "operand": "op2"
+                  }
+              ],
+              "32": [
+                  {
+                      "opcode_index": 61,
+                      "opcode_name": "ZEND_SEND_VAL_EX",
+                      "operand": "op1"
+                  }
+              ],
+              "33": [
+                  {
+                      "opcode_index": 67,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "operand": "op2"
+                  }
+              ],
+              "35": [
+                  {
+                      "opcode_index": 70,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "operand": "op2"
+                  }
+              ],
+              "37": [
+                  {
+                      "opcode_index": 76,
+                      "opcode_name": "ZEND_INIT_STATIC_METHOD_CALL",
+                      "operand": "op1"
+                  }
+              ],
+              "39": [
+                  {
+                      "opcode_index": 76,
+                      "opcode_name": "ZEND_INIT_STATIC_METHOD_CALL",
+                      "operand": "op2"
+                  }
+              ],
+              "41": [
+                  {
+                      "opcode_index": 81,
+                      "opcode_name": "ZEND_RETURN",
+                      "operand": "op1"
+                  }
+              ]
+          },
+          "sites": {
+              "calls": [
+                  {
+                      "opcode_index": 0,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "line": 2,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 20,
+                              "printable": true,
+                              "value": "get_declared_classes",
+                              "preview": "get_declared_classes",
+                              "hex": "6765745f6465636c617265645f636c6173736573",
+                              "base64": "Z2V0X2RlY2xhcmVkX2NsYXNzZXM=",
+                              "sha1": "c4fe27ca4c962a4e62d43313d4c23a757b0ea38b"
+                          }
+                      }
+                  },
+                  {
+                      "opcode_index": 1,
+                      "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+                      "line": 2,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 3,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "line": 4,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 2,
+                          "var": 2,
+                          "num": 2,
+                          "opline_num": 2,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 8,
+                              "printable": true,
+                              "value": "readline",
+                              "preview": "readline",
+                              "hex": "726561646c696e65",
+                              "base64": "cmVhZGxpbmU=",
+                              "sha1": "2d9e02a8a394d595c1ab54f6315b05691962004a"
+                          }
+                      }
+                  },
+                  {
+                      "opcode_index": 5,
+                      "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+                      "line": 4,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 9,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "line": 5,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 6,
+                          "var": 6,
+                          "num": 6,
+                          "opline_num": 6,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 4,
+                              "printable": true,
+                              "value": "trim",
+                              "preview": "trim",
+                              "hex": "7472696d",
+                              "base64": "dHJpbQ==",
+                              "sha1": "7ab4b0a80acc6ac1e45dd17da3810e3e8beb829e"
+                          }
+                      }
+                  },
+                  {
+                      "opcode_index": 11,
+                      "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+                      "line": 5,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 15,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "line": 5,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 9,
+                          "var": 9,
+                          "num": 9,
+                          "opline_num": 9,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 6,
+                              "printable": true,
+                              "value": "is_dir",
+                              "preview": "is_dir",
+                              "hex": "69735f646972",
+                              "base64": "aXNfZGly",
+                              "sha1": "d5ffe1efe416a48c794b4c339c9db23d31d92d85"
+                          }
+                      }
+                  },
+                  {
+                      "opcode_index": 17,
+                      "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+                      "line": 5,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 21,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "line": 5,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 11,
+                          "var": 11,
+                          "num": 11,
+                          "opline_num": 11,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 7,
+                              "printable": true,
+                              "value": "is_file",
+                              "preview": "is_file",
+                              "hex": "69735f66696c65",
+                              "base64": "aXNfZmlsZQ==",
+                              "sha1": "e2f534c7e3bade835d23c7028aefbbd689f43df2"
+                          }
+                      }
+                  },
+                  {
+                      "opcode_index": 23,
+                      "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+                      "line": 5,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 28,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "line": 8,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 14,
+                          "var": 14,
+                          "num": 14,
+                          "opline_num": 14,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 7,
+                              "printable": true,
+                              "value": "dirname",
+                              "preview": "dirname",
+                              "hex": "6469726e616d65",
+                              "base64": "ZGlybmFtZQ==",
+                              "sha1": "89a838f23041b529c83323a6170e69d47600ab83"
+                          }
+                      }
+                  },
+                  {
+                      "opcode_index": 30,
+                      "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+                      "line": 8,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 34,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "line": 15,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 17,
+                          "var": 17,
+                          "num": 17,
+                          "opline_num": 17,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 7,
+                              "printable": true,
+                              "value": "is_file",
+                              "preview": "is_file",
+                              "hex": "69735f66696c65",
+                              "base64": "aXNfZmlsZQ==",
+                              "sha1": "e2f534c7e3bade835d23c7028aefbbd689f43df2"
+                          }
+                      }
+                  },
+                  {
+                      "opcode_index": 36,
+                      "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+                      "line": 15,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 42,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "line": 22,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 20,
+                          "var": 20,
+                          "num": 20,
+                          "opline_num": 20,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 4,
+                              "printable": true,
+                              "value": "glob",
+                              "preview": "glob",
+                              "hex": "676c6f62",
+                              "base64": "Z2xvYg==",
+                              "sha1": "a5a239505e75d4530b2692a575ce969b6e7937a1"
+                          }
+                      }
+                  },
+                  {
+                      "opcode_index": 44,
+                      "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+                      "line": 22,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 46,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "line": 25,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 22,
+                          "var": 22,
+                          "num": 22,
+                          "opline_num": 22,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 15,
+                              "printable": true,
+                              "value": "error_reporting",
+                              "preview": "error_reporting",
+                              "hex": "6572726f725f7265706f7274696e67",
+                              "base64": "ZXJyb3JfcmVwb3J0aW5n",
+                              "sha1": "2a5e3b25794124816986821f40e2151969c2edc2"
+                          }
+                      }
+                  },
+                  {
+                      "opcode_index": 48,
+                      "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+                      "line": 25,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 51,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "line": 28,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 25,
+                          "var": 25,
+                          "num": 25,
+                          "opline_num": 25,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 8,
+                              "printable": true,
+                              "value": "basename",
+                              "preview": "basename",
+                              "hex": "626173656e616d65",
+                              "base64": "YmFzZW5hbWU=",
+                              "sha1": "9abf43b2d3832b1f63f048b857c423adc7076bc6"
+                          }
+                      }
+                  },
+                  {
+                      "opcode_index": 54,
+                      "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+                      "line": 28,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 56,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "line": 30,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 28,
+                          "var": 28,
+                          "num": 28,
+                          "opline_num": 28,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 6,
+                              "printable": true,
+                              "value": "strpos",
+                              "preview": "strpos",
+                              "hex": "737472706f73",
+                              "base64": "c3RycG9z",
+                              "sha1": "467f4cebf5b96233966d9007b30f980acfec303d"
+                          }
+                      }
+                  },
+                  {
+                      "opcode_index": 57,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "line": 30,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 30,
+                          "var": 30,
+                          "num": 30,
+                          "opline_num": 30,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 17,
+                              "printable": true,
+                              "value": "file_get_contents",
+                              "preview": "file_get_contents",
+                              "hex": "66696c655f6765745f636f6e74656e7473",
+                              "base64": "ZmlsZV9nZXRfY29udGVudHM=",
+                              "sha1": "7643e61ac4554fc759a8c1b2475dcec1d3d7651f"
+                          }
+                      }
+                  },
+                  {
+                      "opcode_index": 59,
+                      "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+                      "line": 30,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 62,
+                      "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+                      "line": 30,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 67,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "line": 41,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 33,
+                          "var": 33,
+                          "num": 33,
+                          "opline_num": 33,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 20,
+                              "printable": true,
+                              "value": "get_declared_classes",
+                              "preview": "get_declared_classes",
+                              "hex": "6765745f6465636c617265645f636c6173736573",
+                              "base64": "Z2V0X2RlY2xhcmVkX2NsYXNzZXM=",
+                              "sha1": "c4fe27ca4c962a4e62d43313d4c23a757b0ea38b"
+                          }
+                      }
+                  },
+                  {
+                      "opcode_index": 68,
+                      "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+                      "line": 41,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 70,
+                      "opcode_name": "ZEND_INIT_FCALL_BY_NAME",
+                      "line": 42,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 35,
+                          "var": 35,
+                          "num": 35,
+                          "opline_num": 35,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 10,
+                              "printable": true,
+                              "value": "array_diff",
+                              "preview": "array_diff",
+                              "hex": "61727261795f64696666",
+                              "base64": "YXJyYXlfZGlmZg==",
+                              "sha1": "a72a55608de2d3b8afbbf5f417d732b7a49a8ad4"
+                          }
+                      }
+                  },
+                  {
+                      "opcode_index": 73,
+                      "opcode_name": "ZEND_DO_FCALL_BY_NAME",
+                      "line": 42,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 76,
+                      "opcode_name": "ZEND_INIT_STATIC_METHOD_CALL",
+                      "line": 44,
+                      "op1": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 37,
+                          "var": 37,
+                          "num": 37,
+                          "opline_num": 37,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 15,
+                              "printable": true,
+                              "value": "ReflectionClass",
+                              "preview": "ReflectionClass",
+                              "hex": "5265666c656374696f6e436c617373",
+                              "base64": "UmVmbGVjdGlvbkNsYXNz",
+                              "sha1": "fd1a6076dd293035f55af11ec66f15016023cc36"
+                          }
+                      },
+                      "op2": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 39,
+                          "var": 39,
+                          "num": 39,
+                          "opline_num": 39,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "string",
+                              "length": 6,
+                              "printable": true,
+                              "value": "export",
+                              "preview": "export",
+                              "hex": "6578706f7274",
+                              "base64": "ZXhwb3J0",
+                              "sha1": "51713409935576d63d066e104eb1ad0e37137da7"
+                          }
+                      }
+                  },
+                  {
+                      "opcode_index": 78,
+                      "opcode_name": "ZEND_DO_FCALL",
+                      "line": 44,
+                      "op1": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 0,
+                          "var": 0,
+                          "num": 0,
+                          "opline_num": 0,
+                          "cv_name": null
+                      }
+                  }
+              ],
+              "include_eval": [
+                  {
+                      "opcode_index": 38,
+                      "opcode_name": "ZEND_INCLUDE_OR_EVAL",
+                      "line": 17,
+                      "op1": {
+                          "type": 16,
+                          "type_name": "IS_CV",
+                          "constant": 80,
+                          "var": 80,
+                          "num": 80,
+                          "opline_num": 80,
+                          "cv_name": null
+                      },
+                      "extended_value": 16
+                  },
+                  {
+                      "opcode_index": 64,
+                      "opcode_name": "ZEND_INCLUDE_OR_EVAL",
+                      "line": 32,
+                      "op1": {
+                          "type": 16,
+                          "type_name": "IS_CV",
+                          "constant": 128,
+                          "var": 128,
+                          "num": 128,
+                          "opline_num": 128,
+                          "cv_name": null
+                      },
+                      "extended_value": 16
+                  }
+              ],
+              "lambda_declarations": [],
+              "assignments": [
+                  {
+                      "opcode_index": 2,
+                      "opcode_name": "ZEND_ASSIGN",
+                      "line": 2,
+                      "op1": {
+                          "type": 16,
+                          "type_name": "IS_CV",
+                          "constant": 48,
+                          "var": 48,
+                          "num": 48,
+                          "opline_num": 48,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 4,
+                          "type_name": "IS_VAR",
+                          "constant": 272,
+                          "var": 272,
+                          "num": 272,
+                          "opline_num": 272,
+                          "cv_name": null
+                      },
+                      "result": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 1,
+                          "var": 1,
+                          "num": 1,
+                          "opline_num": 1,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 6,
+                      "opcode_name": "ZEND_ASSIGN",
+                      "line": 4,
+                      "op1": {
+                          "type": 16,
+                          "type_name": "IS_CV",
+                          "constant": 64,
+                          "var": 64,
+                          "num": 64,
+                          "opline_num": 64,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 4,
+                          "type_name": "IS_VAR",
+                          "constant": 304,
+                          "var": 304,
+                          "num": 304,
+                          "opline_num": 304,
+                          "cv_name": null
+                      },
+                      "result": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 3,
+                          "var": 3,
+                          "num": 3,
+                          "opline_num": 3,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 31,
+                      "opcode_name": "ZEND_ASSIGN",
+                      "line": 8,
+                      "op1": {
+                          "type": 16,
+                          "type_name": "IS_CV",
+                          "constant": 80,
+                          "var": 80,
+                          "num": 80,
+                          "opline_num": 80,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 4,
+                          "type_name": "IS_VAR",
+                          "constant": 448,
+                          "var": 448,
+                          "num": 448,
+                          "opline_num": 448,
+                          "cv_name": null
+                      },
+                      "result": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 12,
+                          "var": 12,
+                          "num": 12,
+                          "opline_num": 12,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 33,
+                      "opcode_name": "ZEND_ASSIGN",
+                      "line": 12,
+                      "op1": {
+                          "type": 16,
+                          "type_name": "IS_CV",
+                          "constant": 80,
+                          "var": 80,
+                          "num": 80,
+                          "opline_num": 80,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 16,
+                          "type_name": "IS_CV",
+                          "constant": 144,
+                          "var": 144,
+                          "num": 144,
+                          "opline_num": 144,
+                          "cv_name": null
+                      },
+                      "result": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 13,
+                          "var": 13,
+                          "num": 13,
+                          "opline_num": 13,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 41,
+                      "opcode_name": "ZEND_ASSIGN",
+                      "line": 21,
+                      "op1": {
+                          "type": 16,
+                          "type_name": "IS_CV",
+                          "constant": 96,
+                          "var": 96,
+                          "num": 96,
+                          "opline_num": 96,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 2,
+                          "type_name": "IS_TMP_VAR",
+                          "constant": 448,
+                          "var": 448,
+                          "num": 448,
+                          "opline_num": 448,
+                          "cv_name": null
+                      },
+                      "result": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 17,
+                          "var": 17,
+                          "num": 17,
+                          "opline_num": 17,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 45,
+                      "opcode_name": "ZEND_ASSIGN",
+                      "line": 22,
+                      "op1": {
+                          "type": 16,
+                          "type_name": "IS_CV",
+                          "constant": 112,
+                          "var": 112,
+                          "num": 112,
+                          "opline_num": 112,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 4,
+                          "type_name": "IS_VAR",
+                          "constant": 560,
+                          "var": 560,
+                          "num": 560,
+                          "opline_num": 560,
+                          "cv_name": null
+                      },
+                      "result": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 19,
+                          "var": 19,
+                          "num": 19,
+                          "opline_num": 19,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 55,
+                      "opcode_name": "ZEND_ASSIGN",
+                      "line": 28,
+                      "op1": {
+                          "type": 16,
+                          "type_name": "IS_CV",
+                          "constant": 144,
+                          "var": 144,
+                          "num": 144,
+                          "opline_num": 144,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 4,
+                          "type_name": "IS_VAR",
+                          "constant": 624,
+                          "var": 624,
+                          "num": 624,
+                          "opline_num": 624,
+                          "cv_name": null
+                      },
+                      "result": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 23,
+                          "var": 23,
+                          "num": 23,
+                          "opline_num": 23,
+                          "cv_name": null
+                      }
+                  },
+                  {
+                      "opcode_index": 69,
+                      "opcode_name": "ZEND_ASSIGN",
+                      "line": 41,
+                      "op1": {
+                          "type": 16,
+                          "type_name": "IS_CV",
+                          "constant": 160,
+                          "var": 160,
+                          "num": 160,
+                          "opline_num": 160,
+                          "cv_name": null
+                      },
+                      "op2": {
+                          "type": 4,
+                          "type_name": "IS_VAR",
+                          "constant": 192,
+                          "var": 192,
+                          "num": 192,
+                          "opline_num": 192,
+                          "cv_name": null
+                      },
+                      "result": {
+                          "type": 8,
+                          "type_name": "IS_UNUSED",
+                          "constant": 28,
+                          "var": 28,
+                          "num": 28,
+                          "opline_num": 28,
+                          "cv_name": null
+                      }
+                  }
+              ],
+              "returns": [
+                  {
+                      "opcode_index": 81,
+                      "opcode_name": "ZEND_RETURN",
+                      "line": 49,
+                      "op1": {
+                          "type": 1,
+                          "type_name": "IS_CONST",
+                          "constant": 41,
+                          "var": 41,
+                          "num": 41,
+                          "opline_num": 41,
+                          "cv_name": null,
+                          "literal": {
+                              "type": "int",
+                              "value": 1
+                          }
+                      }
+                  }
+              ]
+          }
+      },
+      "closure_report": []
+    }
+  },
+  "function_index": {},
+  "closure_index": {},
+  "class_index": {}
+}

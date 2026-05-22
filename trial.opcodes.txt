@@ -1,0 +1,2529 @@
+Array
+(
+    [filename] => C:\Users\dev\Desktop\ic71dump-opcodes\trial.php
+    [op_array] => Array
+        (
+            [type] => 2
+            [function_name] => 
+            [fn_flags] => 0
+            [arg_info] => 
+            [num_args] => 0
+            [required_num_args] => 0
+            [return_type_inf] => 
+            [refcount] => 1
+            [literals] => Array
+                (
+                    [0] => get_declared_classes
+                    [1] => get_declared_classes
+                    [2] => readline
+                    [3] => readline
+                    [4] => Enter encrypted files directory or file:
+                    [5] => 
+                    [6] => trim
+                    [7] => trim
+                    [8] => 
+                    [9] => is_dir
+                    [10] => is_dir
+                    [11] => is_file
+                    [12] => is_file
+                    [13] => Directory don't exist! Use current directory!
+                    [14] => dirname
+                    [15] => dirname
+                    [16] => C:\Users\dev\Desktop\ic71dump-opcodes\trial.php
+                    [17] => is_file
+                    [18] => is_file
+                    [19] => \*.php
+                    [20] => glob
+                    [21] => glob
+                    [22] => error_reporting
+                    [23] => error_reporting
+                    [24] => 0
+                    [25] => basename
+                    [26] => basename
+                    [27] => .php
+                    [28] => strpos
+                    [29] => strpos
+                    [30] => file_get_contents
+                    [31] => file_get_contents
+                    [32] => extension_loaded
+                    [33] => get_declared_classes
+                    [34] => get_declared_classes
+                    [35] => array_diff
+                    [36] => array_diff
+                    [37] => ReflectionClass
+                    [38] => reflectionclass
+                    [39] => export
+                    [40] => export
+                    [41] => 1
+                )
+
+            [last_literal] => 42
+            [ioncube_jump_remap_enabled] => 1
+            [ioncube_jump_remap_attempted] => 12
+            [ioncube_jump_remap_count] => 10
+            [ioncube_desc_words] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                    [2] => 0
+                    [3] => -1
+                    [4] => 319154528
+                    [5] => 1846976829
+                    [6] => 319928416
+                    [7] => 0
+                    [8] => 82
+                    [9] => 2
+                    [10] => 0
+                    [11] => 319215008
+                    [12] => 319215012
+                    [13] => 319215016
+                    [14] => 319215020
+                    [15] => 319190016
+                    [16] => 1846976829
+                    [17] => 16
+                    [18] => 0
+                    [19] => 0
+                    [20] => 0
+                    [21] => 319212032
+                    [22] => 0
+                    [23] => 32
+                    [24] => 82
+                    [25] => 0
+                    [26] => 0
+                    [27] => 82
+                    [28] => 1
+                    [29] => 0
+                    [30] => 0
+                    [31] => 0
+                    [32] => 320306048
+                    [33] => 0
+                    [34] => 0
+                    [35] => 0
+                    [36] => 0
+                    [37] => 0
+                    [38] => 0
+                    [39] => 0
+                )
+
+            [opcodes] => Array
+                (
+                    [0] => Array
+                        (
+                            [opcode] => 59
+                            [op1_type] => 8
+                            [op2_type] => 1
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 2
+                            [opcode_name] => ZEND_INIT_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_UNUSED
+                            [op2.literal] => get_declared_classes
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => 163005515
+                        )
+
+                    [1] => Array
+                        (
+                            [opcode] => 131
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 4
+                            [extended_value] => 0
+                            [lineno] => 2
+                            [opcode_name] => ZEND_DO_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_VAR
+                            [result.constant] => 192
+                            [result.var] => 192
+                            [result.num] => 192
+                            [result.opline_num] => 192
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -1357806083
+                        )
+
+                    [2] => Array
+                        (
+                            [opcode] => 38
+                            [op1_type] => 16
+                            [op2_type] => 4
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 2
+                            [opcode_name] => ZEND_ASSIGN
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_VAR
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 1
+                            [result.var] => 1
+                            [result.num] => 1
+                            [result.opline_num] => 1
+                            [op1.constant] => 48
+                            [op1.var] => 48
+                            [op1.num] => 48
+                            [op1.opline_num] => 48
+                            [op2.constant] => 272
+                            [op2.var] => 272
+                            [op2.num] => 272
+                            [op2.opline_num] => 272
+                            [handler] => 229655103
+                        )
+
+                    [3] => Array
+                        (
+                            [opcode] => 59
+                            [op1_type] => 8
+                            [op2_type] => 1
+                            [result_type] => 8
+                            [extended_value] => 1
+                            [lineno] => 4
+                            [opcode_name] => ZEND_INIT_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_UNUSED
+                            [op2.literal] => readline
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 2
+                            [op2.var] => 2
+                            [op2.num] => 2
+                            [op2.opline_num] => 2
+                            [handler] => 1792288552
+                        )
+
+                    [4] => Array
+                        (
+                            [opcode] => 116
+                            [op1_type] => 1
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 4
+                            [opcode_name] => ZEND_SEND_VAL_EX
+                            [op1_type_name] => IS_CONST
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [op1.literal] => Enter encrypted files directory or file:
+                            [result.constant] => 48
+                            [result.var] => 48
+                            [result.num] => 48
+                            [result.opline_num] => 48
+                            [op1.constant] => 4
+                            [op1.var] => 4
+                            [op1.num] => 4
+                            [op1.opline_num] => 4
+                            [op2.constant] => 1
+                            [op2.var] => 1
+                            [op2.num] => 1
+                            [op2.opline_num] => 1
+                            [handler] => -1032017744
+                        )
+
+                    [5] => Array
+                        (
+                            [opcode] => 131
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 4
+                            [extended_value] => 0
+                            [lineno] => 4
+                            [opcode_name] => ZEND_DO_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_VAR
+                            [result.constant] => 224
+                            [result.var] => 224
+                            [result.num] => 224
+                            [result.opline_num] => 224
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => 1541763337
+                        )
+
+                    [6] => Array
+                        (
+                            [opcode] => 38
+                            [op1_type] => 16
+                            [op2_type] => 4
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 4
+                            [opcode_name] => ZEND_ASSIGN
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_VAR
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 3
+                            [result.var] => 3
+                            [result.num] => 3
+                            [result.opline_num] => 3
+                            [op1.constant] => 64
+                            [op1.var] => 64
+                            [op1.num] => 64
+                            [op1.opline_num] => 64
+                            [op2.constant] => 304
+                            [op2.var] => 304
+                            [op2.num] => 304
+                            [op2.opline_num] => 304
+                            [handler] => 1892499266
+                        )
+
+                    [7] => Array
+                        (
+                            [opcode] => 17
+                            [op1_type] => 16
+                            [op2_type] => 1
+                            [result_type] => 2
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_IS_EQUAL
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_TMP_VAR
+                            [op2.literal] => 
+                            [result.constant] => 256
+                            [result.var] => 256
+                            [result.num] => 256
+                            [result.opline_num] => 256
+                            [op1.constant] => 64
+                            [op1.var] => 64
+                            [op1.num] => 64
+                            [op1.opline_num] => 64
+                            [op2.constant] => 5
+                            [op2.var] => 5
+                            [op2.num] => 5
+                            [op2.opline_num] => 5
+                            [handler] => 79227014
+                        )
+
+                    [8] => Array
+                        (
+                            [opcode] => 47
+                            [op1_type] => 2
+                            [op2_type] => 8
+                            [result_type] => 2
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_JMPNZ_EX
+                            [op1_type_name] => IS_TMP_VAR
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_TMP_VAR
+                            [result.constant] => 256
+                            [result.var] => 256
+                            [result.num] => 256
+                            [result.opline_num] => 256
+                            [op1.constant] => 256
+                            [op1.var] => 256
+                            [op1.num] => 256
+                            [op1.opline_num] => 256
+                            [op2.constant] => 14
+                            [op2.var] => 14
+                            [op2.num] => 14
+                            [op2.opline_num] => 14
+                            [handler] => 1509624715
+                            [op2.jump_target] => 14
+                            [op2.jump_target_raw] => 14
+                            [op2.jump_target_line_gap] => -1
+                            [op2.jump_target_source] => abs_ptr-opcodes_base
+                            [op2.raw_u32] => 319190408
+                            [op2.ioncube_has_desc] => 1
+                            [op2.ioncube_flag] => 0
+                            [op2.ioncube_key_byte] => 75
+                            [op2.ioncube_key_dword] => 1687069150
+                        )
+
+                    [9] => Array
+                        (
+                            [opcode] => 59
+                            [op1_type] => 8
+                            [op2_type] => 1
+                            [result_type] => 8
+                            [extended_value] => 1
+                            [lineno] => 5
+                            [opcode_name] => ZEND_INIT_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_UNUSED
+                            [op2.literal] => trim
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 6
+                            [op2.var] => 6
+                            [op2.num] => 6
+                            [op2.opline_num] => 6
+                            [handler] => 1257506568
+                        )
+
+                    [10] => Array
+                        (
+                            [opcode] => 66
+                            [op1_type] => 16
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_SEND_VAR_EX
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 48
+                            [result.var] => 48
+                            [result.num] => 48
+                            [result.opline_num] => 48
+                            [op1.constant] => 64
+                            [op1.var] => 64
+                            [op1.num] => 64
+                            [op1.opline_num] => 64
+                            [op2.constant] => 1
+                            [op2.var] => 1
+                            [op2.num] => 1
+                            [op2.opline_num] => 1
+                            [handler] => -1257669641
+                        )
+
+                    [11] => Array
+                        (
+                            [opcode] => 131
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 4
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_DO_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_VAR
+                            [result.constant] => 272
+                            [result.var] => 272
+                            [result.num] => 272
+                            [result.opline_num] => 272
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -697762684
+                        )
+
+                    [12] => Array
+                        (
+                            [opcode] => 17
+                            [op1_type] => 4
+                            [op2_type] => 1
+                            [result_type] => 2
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_IS_EQUAL
+                            [op1_type_name] => IS_VAR
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_TMP_VAR
+                            [op2.literal] => 
+                            [result.constant] => 288
+                            [result.var] => 288
+                            [result.num] => 288
+                            [result.opline_num] => 288
+                            [op1.constant] => 272
+                            [op1.var] => 272
+                            [op1.num] => 272
+                            [op1.opline_num] => 272
+                            [op2.constant] => 8
+                            [op2.var] => 8
+                            [op2.num] => 8
+                            [op2.opline_num] => 8
+                            [handler] => 1391465152
+                        )
+
+                    [13] => Array
+                        (
+                            [opcode] => 52
+                            [op1_type] => 2
+                            [op2_type] => 8
+                            [result_type] => 2
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_BOOL
+                            [op1_type_name] => IS_TMP_VAR
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_TMP_VAR
+                            [result.constant] => 256
+                            [result.var] => 256
+                            [result.num] => 256
+                            [result.opline_num] => 256
+                            [op1.constant] => 288
+                            [op1.var] => 288
+                            [op1.num] => 288
+                            [op1.opline_num] => 288
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -2111777840
+                        )
+
+                    [14] => Array
+                        (
+                            [opcode] => 47
+                            [op1_type] => 2
+                            [op2_type] => 8
+                            [result_type] => 2
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_JMPNZ_EX
+                            [op1_type_name] => IS_TMP_VAR
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_TMP_VAR
+                            [result.constant] => 256
+                            [result.var] => 256
+                            [result.num] => 256
+                            [result.opline_num] => 256
+                            [op1.constant] => 256
+                            [op1.var] => 256
+                            [op1.num] => 256
+                            [op1.opline_num] => 256
+                            [op2.constant] => 20
+                            [op2.var] => 20
+                            [op2.num] => 20
+                            [op2.opline_num] => 20
+                            [handler] => 663057909
+                            [op2.jump_target] => 20
+                            [op2.jump_target_raw] => 20
+                            [op2.jump_target_line_gap] => -1
+                            [op2.jump_target_source] => abs_ptr-opcodes_base
+                            [op2.raw_u32] => 319190576
+                            [op2.ioncube_has_desc] => 1
+                            [op2.ioncube_flag] => 0
+                            [op2.ioncube_key_byte] => 53
+                            [op2.ioncube_key_dword] => -1964868814
+                        )
+
+                    [15] => Array
+                        (
+                            [opcode] => 59
+                            [op1_type] => 8
+                            [op2_type] => 1
+                            [result_type] => 8
+                            [extended_value] => 1
+                            [lineno] => 5
+                            [opcode_name] => ZEND_INIT_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_UNUSED
+                            [op2.literal] => is_dir
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 9
+                            [op2.var] => 9
+                            [op2.num] => 9
+                            [op2.opline_num] => 9
+                            [handler] => -480399711
+                        )
+
+                    [16] => Array
+                        (
+                            [opcode] => 66
+                            [op1_type] => 16
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_SEND_VAR_EX
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 48
+                            [result.var] => 48
+                            [result.num] => 48
+                            [result.opline_num] => 48
+                            [op1.constant] => 64
+                            [op1.var] => 64
+                            [op1.num] => 64
+                            [op1.opline_num] => 64
+                            [op2.constant] => 1
+                            [op2.var] => 1
+                            [op2.num] => 1
+                            [op2.opline_num] => 1
+                            [handler] => 480301662
+                        )
+
+                    [17] => Array
+                        (
+                            [opcode] => 131
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 4
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_DO_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_VAR
+                            [result.constant] => 304
+                            [result.var] => 304
+                            [result.num] => 304
+                            [result.opline_num] => 304
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -998576490
+                        )
+
+                    [18] => Array
+                        (
+                            [opcode] => 13
+                            [op1_type] => 4
+                            [op2_type] => 8
+                            [result_type] => 2
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_BOOL_NOT
+                            [op1_type_name] => IS_VAR
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_TMP_VAR
+                            [result.constant] => 320
+                            [result.var] => 320
+                            [result.num] => 320
+                            [result.opline_num] => 320
+                            [op1.constant] => 304
+                            [op1.var] => 304
+                            [op1.num] => 304
+                            [op1.opline_num] => 304
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -1875725054
+                        )
+
+                    [19] => Array
+                        (
+                            [opcode] => 52
+                            [op1_type] => 2
+                            [op2_type] => 8
+                            [result_type] => 2
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_BOOL
+                            [op1_type_name] => IS_TMP_VAR
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_TMP_VAR
+                            [result.constant] => 256
+                            [result.var] => 256
+                            [result.num] => 256
+                            [result.opline_num] => 256
+                            [op1.constant] => 320
+                            [op1.var] => 320
+                            [op1.num] => 320
+                            [op1.opline_num] => 320
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => 1875721789
+                        )
+
+                    [20] => Array
+                        (
+                            [opcode] => 46
+                            [op1_type] => 2
+                            [op2_type] => 8
+                            [result_type] => 2
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_JMPZ_EX
+                            [op1_type_name] => IS_TMP_VAR
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_TMP_VAR
+                            [result.constant] => 256
+                            [result.var] => 256
+                            [result.num] => 256
+                            [result.opline_num] => 256
+                            [op1.constant] => 256
+                            [op1.var] => 256
+                            [op1.num] => 256
+                            [op1.opline_num] => 256
+                            [op2.constant] => 26
+                            [op2.var] => 26
+                            [op2.num] => 26
+                            [op2.opline_num] => 26
+                            [handler] => 730400649
+                            [op2.jump_target] => 26
+                            [op2.jump_target_raw] => 26
+                            [op2.jump_target_line_gap] => -1
+                            [op2.jump_target_source] => abs_ptr-opcodes_base
+                            [op2.raw_u32] => 319190744
+                            [op2.ioncube_has_desc] => 1
+                            [op2.ioncube_flag] => 0
+                            [op2.ioncube_key_byte] => 57
+                            [op2.ioncube_key_dword] => 771889293
+                        )
+
+                    [21] => Array
+                        (
+                            [opcode] => 59
+                            [op1_type] => 8
+                            [op2_type] => 1
+                            [result_type] => 8
+                            [extended_value] => 1
+                            [lineno] => 5
+                            [opcode_name] => ZEND_INIT_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_UNUSED
+                            [op2.literal] => is_file
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 11
+                            [op2.var] => 11
+                            [op2.num] => 11
+                            [op2.opline_num] => 11
+                            [handler] => -213008719
+                        )
+
+                    [22] => Array
+                        (
+                            [opcode] => 66
+                            [op1_type] => 16
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_SEND_VAR_EX
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 48
+                            [result.var] => 48
+                            [result.num] => 48
+                            [result.opline_num] => 48
+                            [op1.constant] => 64
+                            [op1.var] => 64
+                            [op1.num] => 64
+                            [op1.opline_num] => 64
+                            [op2.constant] => 1
+                            [op2.var] => 1
+                            [op2.num] => 1
+                            [op2.opline_num] => 1
+                            [handler] => 931920245
+                        )
+
+                    [23] => Array
+                        (
+                            [opcode] => 131
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 4
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_DO_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_VAR
+                            [result.constant] => 336
+                            [result.var] => 336
+                            [result.num] => 336
+                            [result.opline_num] => 336
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -1107258132
+                        )
+
+                    [24] => Array
+                        (
+                            [opcode] => 13
+                            [op1_type] => 4
+                            [op2_type] => 8
+                            [result_type] => 2
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_BOOL_NOT
+                            [op1_type_name] => IS_VAR
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_TMP_VAR
+                            [result.constant] => 352
+                            [result.var] => 352
+                            [result.num] => 352
+                            [result.opline_num] => 352
+                            [op1.constant] => 336
+                            [op1.var] => 336
+                            [op1.num] => 336
+                            [op1.opline_num] => 336
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -482228623
+                        )
+
+                    [25] => Array
+                        (
+                            [opcode] => 52
+                            [op1_type] => 2
+                            [op2_type] => 8
+                            [result_type] => 2
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_BOOL
+                            [op1_type_name] => IS_TMP_VAR
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_TMP_VAR
+                            [result.constant] => 256
+                            [result.var] => 256
+                            [result.num] => 256
+                            [result.opline_num] => 256
+                            [op1.constant] => 352
+                            [op1.var] => 352
+                            [op1.num] => 352
+                            [op1.opline_num] => 352
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => 1842297919
+                        )
+
+                    [26] => Array
+                        (
+                            [opcode] => 43
+                            [op1_type] => 2
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 5
+                            [opcode_name] => ZEND_JMPZ
+                            [op1_type_name] => IS_TMP_VAR
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 256
+                            [op1.var] => 256
+                            [op1.num] => 256
+                            [op1.opline_num] => 256
+                            [op2.constant] => 33
+                            [op2.var] => 33
+                            [op2.num] => 33
+                            [op2.opline_num] => 33
+                            [handler] => -882253687
+                            [op2.jump_target] => 33
+                            [op2.jump_target_raw] => 33
+                            [op2.jump_target_line_gap] => 33
+                            [op2.jump_target_source] => ioncube_line_gap
+                            [op2.raw_u32] => 319190940
+                            [op2.ioncube_has_desc] => 1
+                            [op2.ioncube_flag] => 0
+                            [op2.ioncube_key_byte] => 217
+                            [op2.ioncube_key_dword] => -538399952
+                        )
+
+                    [27] => Array
+                        (
+                            [opcode] => 40
+                            [op1_type] => 1
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 7
+                            [opcode_name] => ZEND_ECHO
+                            [op1_type_name] => IS_CONST
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [op1.literal] => Directory don't exist! Use current directory!
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 13
+                            [op1.var] => 13
+                            [op1.num] => 13
+                            [op1.opline_num] => 13
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -781209821
+                        )
+
+                    [28] => Array
+                        (
+                            [opcode] => 59
+                            [op1_type] => 8
+                            [op2_type] => 1
+                            [result_type] => 8
+                            [extended_value] => 1
+                            [lineno] => 8
+                            [opcode_name] => ZEND_INIT_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_UNUSED
+                            [op2.literal] => dirname
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 14
+                            [op2.var] => 14
+                            [op2.num] => 14
+                            [op2.opline_num] => 14
+                            [handler] => 1190660868
+                        )
+
+                    [29] => Array
+                        (
+                            [opcode] => 116
+                            [op1_type] => 1
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 8
+                            [opcode_name] => ZEND_SEND_VAL_EX
+                            [op1_type_name] => IS_CONST
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [op1.literal] => C:\Users\dev\Desktop\ic71dump-opcodes\trial.php
+                            [result.constant] => 48
+                            [result.var] => 48
+                            [result.num] => 48
+                            [result.opline_num] => 48
+                            [op1.constant] => 16
+                            [op1.var] => 16
+                            [op1.num] => 16
+                            [op1.opline_num] => 16
+                            [op2.constant] => 1
+                            [op2.var] => 1
+                            [op2.num] => 1
+                            [op2.opline_num] => 1
+                            [handler] => 881483334
+                        )
+
+                    [30] => Array
+                        (
+                            [opcode] => 131
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 4
+                            [extended_value] => 0
+                            [lineno] => 8
+                            [opcode_name] => ZEND_DO_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_VAR
+                            [result.constant] => 368
+                            [result.var] => 368
+                            [result.num] => 368
+                            [result.opline_num] => 368
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -1508340492
+                        )
+
+                    [31] => Array
+                        (
+                            [opcode] => 38
+                            [op1_type] => 16
+                            [op2_type] => 4
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 8
+                            [opcode_name] => ZEND_ASSIGN
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_VAR
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 12
+                            [result.var] => 12
+                            [result.num] => 12
+                            [result.opline_num] => 12
+                            [op1.constant] => 80
+                            [op1.var] => 80
+                            [op1.num] => 80
+                            [op1.opline_num] => 80
+                            [op2.constant] => 448
+                            [op2.var] => 448
+                            [op2.num] => 448
+                            [op2.opline_num] => 448
+                            [handler] => 146097978
+                        )
+
+                    [32] => Array
+                        (
+                            [opcode] => 42
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 8
+                            [opcode_name] => ZEND_JMP
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 34
+                            [op1.var] => 34
+                            [op1.num] => 34
+                            [op1.opline_num] => 34
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -864882386
+                            [op1.jump_target] => 34
+                            [op1.jump_target_raw] => 34
+                            [op1.jump_target_line_gap] => -1
+                            [op1.jump_target_source] => abs_ptr-opcodes_base
+                            [op1.raw_u32] => 319190968
+                            [op1.ioncube_has_desc] => 1
+                            [op1.ioncube_flag] => 0
+                            [op1.ioncube_key_byte] => 222
+                            [op1.ioncube_key_dword] => -487318598
+                        )
+
+                    [33] => Array
+                        (
+                            [opcode] => 38
+                            [op1_type] => 16
+                            [op2_type] => 16
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 12
+                            [opcode_name] => ZEND_ASSIGN
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_CV
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 13
+                            [result.var] => 13
+                            [result.num] => 13
+                            [result.opline_num] => 13
+                            [op1.constant] => 80
+                            [op1.var] => 80
+                            [op1.num] => 80
+                            [op1.opline_num] => 80
+                            [op2.constant] => 144
+                            [op2.var] => 144
+                            [op2.num] => 144
+                            [op2.opline_num] => 144
+                            [handler] => -1290899455
+                        )
+
+                    [34] => Array
+                        (
+                            [opcode] => 59
+                            [op1_type] => 8
+                            [op2_type] => 1
+                            [result_type] => 8
+                            [extended_value] => 1
+                            [lineno] => 15
+                            [opcode_name] => ZEND_INIT_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_UNUSED
+                            [op2.literal] => is_file
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 17
+                            [op2.var] => 17
+                            [op2.num] => 17
+                            [op2.opline_num] => 17
+                            [handler] => -1675439650
+                        )
+
+                    [35] => Array
+                        (
+                            [opcode] => 66
+                            [op1_type] => 16
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 15
+                            [opcode_name] => ZEND_SEND_VAR_EX
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 48
+                            [result.var] => 48
+                            [result.num] => 48
+                            [result.opline_num] => 48
+                            [op1.constant] => 80
+                            [op1.var] => 80
+                            [op1.num] => 80
+                            [op1.opline_num] => 80
+                            [op2.constant] => 1
+                            [op2.var] => 1
+                            [op2.num] => 1
+                            [op2.opline_num] => 1
+                            [handler] => 1992996916
+                        )
+
+                    [36] => Array
+                        (
+                            [opcode] => 131
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 4
+                            [extended_value] => 0
+                            [lineno] => 15
+                            [opcode_name] => ZEND_DO_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_VAR
+                            [result.constant] => 416
+                            [result.var] => 416
+                            [result.num] => 416
+                            [result.opline_num] => 416
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => 2043106091
+                        )
+
+                    [37] => Array
+                        (
+                            [opcode] => 43
+                            [op1_type] => 4
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 15
+                            [opcode_name] => ZEND_JMPZ
+                            [op1_type_name] => IS_VAR
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 416
+                            [op1.var] => 416
+                            [op1.num] => 416
+                            [op1.opline_num] => 416
+                            [op2.constant] => 40
+                            [op2.var] => 40
+                            [op2.num] => 40
+                            [op2.opline_num] => 40
+                            [handler] => -1492808475
+                            [op2.jump_target] => 40
+                            [op2.jump_target_raw] => 40
+                            [op2.jump_target_line_gap] => 40
+                            [op2.jump_target_source] => ioncube_line_gap
+                            [op2.raw_u32] => 319191136
+                            [op2.ioncube_has_desc] => 1
+                            [op2.ioncube_flag] => 0
+                            [op2.ioncube_key_byte] => 181
+                            [op2.ioncube_key_dword] => -284081652
+                        )
+
+                    [38] => Array
+                        (
+                            [opcode] => 73
+                            [op1_type] => 16
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 16
+                            [lineno] => 17
+                            [opcode_name] => ZEND_INCLUDE_OR_EVAL
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 15
+                            [result.var] => 15
+                            [result.num] => 15
+                            [result.opline_num] => 15
+                            [op1.constant] => 80
+                            [op1.var] => 80
+                            [op1.num] => 80
+                            [op1.opline_num] => 80
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -2143522350
+                        )
+
+                    [39] => Array
+                        (
+                            [opcode] => 42
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 17
+                            [opcode_name] => ZEND_JMP
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 67
+                            [op1.var] => 67
+                            [op1.num] => 67
+                            [op1.opline_num] => 67
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => 530653949
+                            [op1.jump_target] => 67
+                            [op1.jump_target_raw] => 67
+                            [op1.jump_target_line_gap] => -1
+                            [op1.jump_target_source] => abs_ptr-opcodes_base
+                            [op1.raw_u32] => 319191892
+                            [op1.ioncube_has_desc] => 1
+                            [op1.ioncube_flag] => 0
+                            [op1.ioncube_key_byte] => 13
+                            [op1.ioncube_key_dword] => 85333560
+                        )
+
+                    [40] => Array
+                        (
+                            [opcode] => 8
+                            [op1_type] => 16
+                            [op2_type] => 1
+                            [result_type] => 2
+                            [extended_value] => 0
+                            [lineno] => 21
+                            [opcode_name] => ZEND_CONCAT
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_TMP_VAR
+                            [op2.literal] => \*.php
+                            [result.constant] => 448
+                            [result.var] => 448
+                            [result.num] => 448
+                            [result.opline_num] => 448
+                            [op1.constant] => 80
+                            [op1.var] => 80
+                            [op1.num] => 80
+                            [op1.opline_num] => 80
+                            [op2.constant] => 19
+                            [op2.var] => 19
+                            [op2.num] => 19
+                            [op2.opline_num] => 19
+                            [handler] => 1691912950
+                        )
+
+                    [41] => Array
+                        (
+                            [opcode] => 38
+                            [op1_type] => 16
+                            [op2_type] => 2
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 21
+                            [opcode_name] => ZEND_ASSIGN
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_TMP_VAR
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 17
+                            [result.var] => 17
+                            [result.num] => 17
+                            [result.opline_num] => 17
+                            [op1.constant] => 96
+                            [op1.var] => 96
+                            [op1.num] => 96
+                            [op1.opline_num] => 96
+                            [op2.constant] => 448
+                            [op2.var] => 448
+                            [op2.num] => 448
+                            [op2.opline_num] => 448
+                            [handler] => -664430614
+                        )
+
+                    [42] => Array
+                        (
+                            [opcode] => 59
+                            [op1_type] => 8
+                            [op2_type] => 1
+                            [result_type] => 8
+                            [extended_value] => 1
+                            [lineno] => 22
+                            [opcode_name] => ZEND_INIT_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_UNUSED
+                            [op2.literal] => glob
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 20
+                            [op2.var] => 20
+                            [op2.num] => 20
+                            [op2.opline_num] => 20
+                            [handler] => -1809131050
+                        )
+
+                    [43] => Array
+                        (
+                            [opcode] => 66
+                            [op1_type] => 16
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 22
+                            [opcode_name] => ZEND_SEND_VAR_EX
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 48
+                            [result.var] => 48
+                            [result.num] => 48
+                            [result.opline_num] => 48
+                            [op1.constant] => 96
+                            [op1.var] => 96
+                            [op1.num] => 96
+                            [op1.opline_num] => 96
+                            [op2.constant] => 1
+                            [op2.var] => 1
+                            [op2.num] => 1
+                            [op2.opline_num] => 1
+                            [handler] => -764535664
+                        )
+
+                    [44] => Array
+                        (
+                            [opcode] => 131
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 4
+                            [extended_value] => 0
+                            [lineno] => 22
+                            [opcode_name] => ZEND_DO_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_VAR
+                            [result.constant] => 480
+                            [result.var] => 480
+                            [result.num] => 480
+                            [result.opline_num] => 480
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -1825719871
+                        )
+
+                    [45] => Array
+                        (
+                            [opcode] => 38
+                            [op1_type] => 16
+                            [op2_type] => 4
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 22
+                            [opcode_name] => ZEND_ASSIGN
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_VAR
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 19
+                            [result.var] => 19
+                            [result.num] => 19
+                            [result.opline_num] => 19
+                            [op1.constant] => 112
+                            [op1.var] => 112
+                            [op1.num] => 112
+                            [op1.opline_num] => 112
+                            [op2.constant] => 560
+                            [op2.var] => 560
+                            [op2.num] => 560
+                            [op2.opline_num] => 560
+                            [handler] => -614034199
+                        )
+
+                    [46] => Array
+                        (
+                            [opcode] => 59
+                            [op1_type] => 8
+                            [op2_type] => 1
+                            [result_type] => 8
+                            [extended_value] => 1
+                            [lineno] => 25
+                            [opcode_name] => ZEND_INIT_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_UNUSED
+                            [op2.literal] => error_reporting
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 22
+                            [op2.var] => 22
+                            [op2.num] => 22
+                            [op2.opline_num] => 22
+                            [handler] => -848068465
+                        )
+
+                    [47] => Array
+                        (
+                            [opcode] => 116
+                            [op1_type] => 1
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 25
+                            [opcode_name] => ZEND_SEND_VAL_EX
+                            [op1_type_name] => IS_CONST
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [op1.literal] => 0
+                            [result.constant] => 48
+                            [result.var] => 48
+                            [result.num] => 48
+                            [result.opline_num] => 48
+                            [op1.constant] => 24
+                            [op1.var] => 24
+                            [op1.num] => 24
+                            [op1.opline_num] => 24
+                            [op2.constant] => 1
+                            [op2.var] => 1
+                            [op2.num] => 1
+                            [op2.opline_num] => 1
+                            [handler] => 1324360764
+                        )
+
+                    [48] => Array
+                        (
+                            [opcode] => 131
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 25
+                            [opcode_name] => ZEND_DO_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 20
+                            [result.var] => 20
+                            [result.num] => 20
+                            [result.opline_num] => 20
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => 597492897
+                        )
+
+                    [49] => Array
+                        (
+                            [opcode] => 77
+                            [op1_type] => 16
+                            [op2_type] => 8
+                            [result_type] => 4
+                            [extended_value] => 0
+                            [lineno] => 27
+                            [opcode_name] => ZEND_FE_RESET_R
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_VAR
+                            [result.constant] => 528
+                            [result.var] => 528
+                            [result.num] => 528
+                            [result.opline_num] => 528
+                            [op1.constant] => 112
+                            [op1.var] => 112
+                            [op1.num] => 112
+                            [op1.opline_num] => 112
+                            [op2.constant] => 66
+                            [op2.var] => 66
+                            [op2.num] => 66
+                            [op2.opline_num] => 66
+                            [handler] => -1123989009
+                            [op2.jump_target] => 66
+                            [op2.jump_target_raw] => 66
+                            [op2.jump_target_line_gap] => -1
+                            [op2.jump_target_source] => abs_ptr-opcodes_base
+                            [op2.raw_u32] => 319191864
+                            [op2.ioncube_has_desc] => 1
+                            [op2.ioncube_flag] => 0
+                            [op2.ioncube_key_byte] => 175
+                            [op2.ioncube_key_dword] => 1442844857
+                        )
+
+                    [50] => Array
+                        (
+                            [opcode] => 78
+                            [op1_type] => 4
+                            [op2_type] => 16
+                            [result_type] => 8
+                            [extended_value] => 448
+                            [lineno] => 27
+                            [opcode_name] => ZEND_FE_FETCH_R
+                            [op1_type_name] => IS_VAR
+                            [op2_type_name] => IS_CV
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 528
+                            [op1.var] => 528
+                            [op1.num] => 528
+                            [op1.opline_num] => 528
+                            [op2.constant] => 128
+                            [op2.var] => 128
+                            [op2.num] => 128
+                            [op2.opline_num] => 128
+                            [handler] => -1048670621
+                        )
+
+                    [51] => Array
+                        (
+                            [opcode] => 59
+                            [op1_type] => 8
+                            [op2_type] => 1
+                            [result_type] => 8
+                            [extended_value] => 2
+                            [lineno] => 28
+                            [opcode_name] => ZEND_INIT_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_UNUSED
+                            [op2.literal] => basename
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 25
+                            [op2.var] => 25
+                            [op2.num] => 25
+                            [op2.opline_num] => 25
+                            [handler] => 1065448061
+                        )
+
+                    [52] => Array
+                        (
+                            [opcode] => 66
+                            [op1_type] => 16
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 28
+                            [opcode_name] => ZEND_SEND_VAR_EX
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 48
+                            [result.var] => 48
+                            [result.num] => 48
+                            [result.opline_num] => 48
+                            [op1.constant] => 128
+                            [op1.var] => 128
+                            [op1.num] => 128
+                            [op1.opline_num] => 128
+                            [op2.constant] => 1
+                            [op2.var] => 1
+                            [op2.num] => 1
+                            [op2.opline_num] => 1
+                            [handler] => 831389555
+                        )
+
+                    [53] => Array
+                        (
+                            [opcode] => 116
+                            [op1_type] => 1
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 28
+                            [opcode_name] => ZEND_SEND_VAL_EX
+                            [op1_type_name] => IS_CONST
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [op1.literal] => .php
+                            [result.constant] => 64
+                            [result.var] => 64
+                            [result.num] => 64
+                            [result.opline_num] => 64
+                            [op1.constant] => 27
+                            [op1.var] => 27
+                            [op1.num] => 27
+                            [op1.opline_num] => 27
+                            [op2.constant] => 2
+                            [op2.var] => 2
+                            [op2.num] => 2
+                            [op2.opline_num] => 2
+                            [handler] => -580667473
+                        )
+
+                    [54] => Array
+                        (
+                            [opcode] => 131
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 4
+                            [extended_value] => 0
+                            [lineno] => 28
+                            [opcode_name] => ZEND_DO_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_VAR
+                            [result.constant] => 544
+                            [result.var] => 544
+                            [result.num] => 544
+                            [result.opline_num] => 544
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => 380124228
+                        )
+
+                    [55] => Array
+                        (
+                            [opcode] => 38
+                            [op1_type] => 16
+                            [op2_type] => 4
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 28
+                            [opcode_name] => ZEND_ASSIGN
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_VAR
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 23
+                            [result.var] => 23
+                            [result.num] => 23
+                            [result.opline_num] => 23
+                            [op1.constant] => 144
+                            [op1.var] => 144
+                            [op1.num] => 144
+                            [op1.opline_num] => 144
+                            [op2.constant] => 624
+                            [op2.var] => 624
+                            [op2.num] => 624
+                            [op2.opline_num] => 624
+                            [handler] => 2059875656
+                        )
+
+                    [56] => Array
+                        (
+                            [opcode] => 59
+                            [op1_type] => 8
+                            [op2_type] => 1
+                            [result_type] => 8
+                            [extended_value] => 2
+                            [lineno] => 30
+                            [opcode_name] => ZEND_INIT_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_UNUSED
+                            [op2.literal] => strpos
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 28
+                            [op2.var] => 28
+                            [op2.num] => 28
+                            [op2.opline_num] => 28
+                            [handler] => 547253602
+                        )
+
+                    [57] => Array
+                        (
+                            [opcode] => 59
+                            [op1_type] => 8
+                            [op2_type] => 1
+                            [result_type] => 8
+                            [extended_value] => 1
+                            [lineno] => 30
+                            [opcode_name] => ZEND_INIT_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_UNUSED
+                            [op2.literal] => file_get_contents
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 30
+                            [op2.var] => 30
+                            [op2.num] => 30
+                            [op2.opline_num] => 30
+                            [handler] => 1775707179
+                        )
+
+                    [58] => Array
+                        (
+                            [opcode] => 66
+                            [op1_type] => 16
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 30
+                            [opcode_name] => ZEND_SEND_VAR_EX
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 48
+                            [result.var] => 48
+                            [result.num] => 48
+                            [result.opline_num] => 48
+                            [op1.constant] => 128
+                            [op1.var] => 128
+                            [op1.num] => 128
+                            [op1.opline_num] => 128
+                            [op2.constant] => 1
+                            [op2.var] => 1
+                            [op2.num] => 1
+                            [op2.opline_num] => 1
+                            [handler] => -263438670
+                        )
+
+                    [59] => Array
+                        (
+                            [opcode] => 131
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 4
+                            [extended_value] => 0
+                            [lineno] => 30
+                            [opcode_name] => ZEND_DO_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_VAR
+                            [result.constant] => 576
+                            [result.var] => 576
+                            [result.num] => 576
+                            [result.opline_num] => 576
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -1742294326
+                        )
+
+                    [60] => Array
+                        (
+                            [opcode] => 50
+                            [op1_type] => 4
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 30
+                            [opcode_name] => ZEND_SEND_VAR_NO_REF_EX
+                            [op1_type_name] => IS_VAR
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 48
+                            [result.var] => 48
+                            [result.num] => 48
+                            [result.opline_num] => 48
+                            [op1.constant] => 576
+                            [op1.var] => 576
+                            [op1.num] => 576
+                            [op1.opline_num] => 576
+                            [op2.constant] => 1
+                            [op2.var] => 1
+                            [op2.num] => 1
+                            [op2.opline_num] => 1
+                            [handler] => 1107173299
+                        )
+
+                    [61] => Array
+                        (
+                            [opcode] => 116
+                            [op1_type] => 1
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 30
+                            [opcode_name] => ZEND_SEND_VAL_EX
+                            [op1_type_name] => IS_CONST
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [op1.literal] => extension_loaded
+                            [result.constant] => 64
+                            [result.var] => 64
+                            [result.num] => 64
+                            [result.opline_num] => 64
+                            [op1.constant] => 32
+                            [op1.var] => 32
+                            [op1.num] => 32
+                            [op1.opline_num] => 32
+                            [op2.constant] => 2
+                            [op2.var] => 2
+                            [op2.num] => 2
+                            [op2.opline_num] => 2
+                            [handler] => 2093094414
+                        )
+
+                    [62] => Array
+                        (
+                            [opcode] => 131
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 4
+                            [extended_value] => 0
+                            [lineno] => 30
+                            [opcode_name] => ZEND_DO_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_VAR
+                            [result.constant] => 592
+                            [result.var] => 592
+                            [result.num] => 592
+                            [result.opline_num] => 592
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -848042081
+                        )
+
+                    [63] => Array
+                        (
+                            [opcode] => 43
+                            [op1_type] => 4
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 30
+                            [opcode_name] => ZEND_JMPZ
+                            [op1_type_name] => IS_VAR
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 592
+                            [op1.var] => 592
+                            [op1.num] => 592
+                            [op1.opline_num] => 592
+                            [op2.constant] => 67
+                            [op2.var] => 67
+                            [op2.num] => 67
+                            [op2.opline_num] => 67
+                            [handler] => -764348016
+                            [op2.jump_target] => 67
+                            [op2.jump_target_raw] => 65
+                            [op2.jump_target_line_gap] => 67
+                            [op2.jump_target_source] => ioncube_line_gap
+                            [op2.raw_u32] => 319191836
+                            [op2.ioncube_has_desc] => 1
+                            [op2.ioncube_flag] => 0
+                            [op2.ioncube_key_byte] => 192
+                            [op2.ioncube_key_dword] => -1611511177
+                        )
+
+                    [64] => Array
+                        (
+                            [opcode] => 73
+                            [op1_type] => 16
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 16
+                            [lineno] => 32
+                            [opcode_name] => ZEND_INCLUDE_OR_EVAL
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 26
+                            [result.var] => 26
+                            [result.num] => 26
+                            [result.opline_num] => 26
+                            [op1.constant] => 128
+                            [op1.var] => 128
+                            [op1.num] => 128
+                            [op1.opline_num] => 128
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => 613995894
+                        )
+
+                    [65] => Array
+                        (
+                            [opcode] => 42
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 32
+                            [opcode_name] => ZEND_JMP
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 50
+                            [op1.var] => 50
+                            [op1.num] => 50
+                            [op1.opline_num] => 50
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => 313274352
+                            [op1.jump_target] => 50
+                            [op1.jump_target_raw] => 50
+                            [op1.jump_target_line_gap] => -1
+                            [op1.jump_target_source] => abs_ptr-opcodes_base
+                            [op1.raw_u32] => 319191416
+                            [op1.ioncube_has_desc] => 1
+                            [op1.ioncube_flag] => 0
+                            [op1.ioncube_key_byte] => 0
+                            [op1.ioncube_key_dword] => -823162936
+                        )
+
+                    [66] => Array
+                        (
+                            [opcode] => 127
+                            [op1_type] => 4
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 32
+                            [opcode_name] => ZEND_FE_FREE
+                            [op1_type_name] => IS_VAR
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 528
+                            [op1.var] => 528
+                            [op1.num] => 528
+                            [op1.opline_num] => 528
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => 431704075
+                        )
+
+                    [67] => Array
+                        (
+                            [opcode] => 59
+                            [op1_type] => 8
+                            [op2_type] => 1
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 41
+                            [opcode_name] => ZEND_INIT_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_UNUSED
+                            [op2.literal] => get_declared_classes
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 33
+                            [op2.var] => 33
+                            [op2.num] => 33
+                            [op2.opline_num] => 33
+                            [handler] => -1174079496
+                        )
+
+                    [68] => Array
+                        (
+                            [opcode] => 131
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 4
+                            [extended_value] => 0
+                            [lineno] => 41
+                            [opcode_name] => ZEND_DO_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_VAR
+                            [result.constant] => 624
+                            [result.var] => 624
+                            [result.num] => 624
+                            [result.opline_num] => 624
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => 246424668
+                        )
+
+                    [69] => Array
+                        (
+                            [opcode] => 38
+                            [op1_type] => 16
+                            [op2_type] => 4
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 41
+                            [opcode_name] => ZEND_ASSIGN
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_VAR
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 28
+                            [result.var] => 28
+                            [result.num] => 28
+                            [result.opline_num] => 28
+                            [op1.constant] => 160
+                            [op1.var] => 160
+                            [op1.num] => 160
+                            [op1.opline_num] => 160
+                            [op2.constant] => 192
+                            [op2.var] => 192
+                            [op2.num] => 192
+                            [op2.opline_num] => 192
+                            [handler] => -714564889
+                        )
+
+                    [70] => Array
+                        (
+                            [opcode] => 59
+                            [op1_type] => 8
+                            [op2_type] => 1
+                            [result_type] => 8
+                            [extended_value] => 2
+                            [lineno] => 42
+                            [opcode_name] => ZEND_INIT_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_UNUSED
+                            [op2.literal] => array_diff
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 35
+                            [op2.var] => 35
+                            [op2.num] => 35
+                            [op2.opline_num] => 35
+                            [handler] => 1508316187
+                        )
+
+                    [71] => Array
+                        (
+                            [opcode] => 66
+                            [op1_type] => 16
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 42
+                            [opcode_name] => ZEND_SEND_VAR_EX
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 48
+                            [result.var] => 48
+                            [result.num] => 48
+                            [result.opline_num] => 48
+                            [op1.constant] => 160
+                            [op1.var] => 160
+                            [op1.num] => 160
+                            [op1.opline_num] => 160
+                            [op2.constant] => 1
+                            [op2.var] => 1
+                            [op2.num] => 1
+                            [op2.opline_num] => 1
+                            [handler] => -96062280
+                        )
+
+                    [72] => Array
+                        (
+                            [opcode] => 66
+                            [op1_type] => 16
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 42
+                            [opcode_name] => ZEND_SEND_VAR_EX
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 64
+                            [result.var] => 64
+                            [result.num] => 64
+                            [result.opline_num] => 64
+                            [op1.constant] => 48
+                            [op1.var] => 48
+                            [op1.num] => 48
+                            [op1.opline_num] => 48
+                            [op2.constant] => 2
+                            [op2.var] => 2
+                            [op2.num] => 2
+                            [op2.opline_num] => 2
+                            [handler] => 2043000635
+                        )
+
+                    [73] => Array
+                        (
+                            [opcode] => 131
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 4
+                            [extended_value] => 0
+                            [lineno] => 42
+                            [opcode_name] => ZEND_DO_FCALL_BY_NAME
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_VAR
+                            [result.constant] => 656
+                            [result.var] => 656
+                            [result.num] => 656
+                            [result.opline_num] => 656
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => 1742294325
+                        )
+
+                    [74] => Array
+                        (
+                            [opcode] => 77
+                            [op1_type] => 4
+                            [op2_type] => 8
+                            [result_type] => 4
+                            [extended_value] => 0
+                            [lineno] => 42
+                            [opcode_name] => ZEND_FE_RESET_R
+                            [op1_type_name] => IS_VAR
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_VAR
+                            [result.constant] => 672
+                            [result.var] => 672
+                            [result.num] => 672
+                            [result.opline_num] => 672
+                            [op1.constant] => 656
+                            [op1.var] => 656
+                            [op1.num] => 656
+                            [op1.opline_num] => 656
+                            [op2.constant] => 80
+                            [op2.var] => 80
+                            [op2.num] => 80
+                            [op2.opline_num] => 80
+                            [handler] => 1692082950
+                            [op2.jump_target] => 80
+                            [op2.jump_target_raw] => 80
+                            [op2.jump_target_line_gap] => -1
+                            [op2.jump_target_source] => abs_ptr-opcodes_base
+                            [op2.raw_u32] => 319192256
+                            [op2.ioncube_has_desc] => 1
+                            [op2.ioncube_flag] => 0
+                            [op2.ioncube_key_byte] => 118
+                            [op2.ioncube_key_dword] => 58895254
+                        )
+
+                    [75] => Array
+                        (
+                            [opcode] => 78
+                            [op1_type] => 4
+                            [op2_type] => 16
+                            [result_type] => 8
+                            [extended_value] => 140
+                            [lineno] => 42
+                            [opcode_name] => ZEND_FE_FETCH_R
+                            [op1_type_name] => IS_VAR
+                            [op2_type_name] => IS_CV
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 672
+                            [op1.var] => 672
+                            [op1.num] => 672
+                            [op1.opline_num] => 672
+                            [op2.constant] => 176
+                            [op2.var] => 176
+                            [op2.num] => 176
+                            [op2.opline_num] => 176
+                            [handler] => 614165382
+                        )
+
+                    [76] => Array
+                        (
+                            [opcode] => 113
+                            [op1_type] => 1
+                            [op2_type] => 1
+                            [result_type] => 8
+                            [extended_value] => 1
+                            [lineno] => 44
+                            [opcode_name] => ZEND_INIT_STATIC_METHOD_CALL
+                            [op1_type_name] => IS_CONST
+                            [op2_type_name] => IS_CONST
+                            [result_type_name] => IS_UNUSED
+                            [op1.literal] => ReflectionClass
+                            [op2.literal] => export
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 37
+                            [op1.var] => 37
+                            [op1.num] => 37
+                            [op1.opline_num] => 37
+                            [op2.constant] => 39
+                            [op2.var] => 39
+                            [op2.num] => 39
+                            [op2.opline_num] => 39
+                            [handler] => 981774952
+                        )
+
+                    [77] => Array
+                        (
+                            [opcode] => 66
+                            [op1_type] => 16
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 44
+                            [opcode_name] => ZEND_SEND_VAR_EX
+                            [op1_type_name] => IS_CV
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 48
+                            [result.var] => 48
+                            [result.num] => 48
+                            [result.opline_num] => 48
+                            [op1.constant] => 176
+                            [op1.var] => 176
+                            [op1.num] => 176
+                            [op1.opline_num] => 176
+                            [op2.constant] => 1
+                            [op2.var] => 1
+                            [op2.num] => 1
+                            [op2.opline_num] => 1
+                            [handler] => 363453271
+                        )
+
+                    [78] => Array
+                        (
+                            [opcode] => 60
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 44
+                            [opcode_name] => ZEND_DO_FCALL
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 31
+                            [result.var] => 31
+                            [result.num] => 31
+                            [result.opline_num] => 31
+                            [op1.constant] => 0
+                            [op1.var] => 0
+                            [op1.num] => 0
+                            [op1.opline_num] => 0
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -1642023348
+                        )
+
+                    [79] => Array
+                        (
+                            [opcode] => 42
+                            [op1_type] => 8
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 44
+                            [opcode_name] => ZEND_JMP
+                            [op1_type_name] => IS_UNUSED
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 75
+                            [op1.var] => 75
+                            [op1.num] => 75
+                            [op1.opline_num] => 75
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -2076526234
+                            [op1.jump_target] => 75
+                            [op1.jump_target_raw] => 75
+                            [op1.jump_target_line_gap] => -1
+                            [op1.jump_target_source] => abs_ptr-opcodes_base
+                            [op1.raw_u32] => 319192116
+                            [op1.ioncube_has_desc] => 1
+                            [op1.ioncube_flag] => 0
+                            [op1.ioncube_key_byte] => 150
+                            [op1.ioncube_key_dword] => 1496118622
+                        )
+
+                    [80] => Array
+                        (
+                            [opcode] => 127
+                            [op1_type] => 4
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => 0
+                            [lineno] => 44
+                            [opcode_name] => ZEND_FE_FREE
+                            [op1_type_name] => IS_VAR
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 672
+                            [op1.var] => 672
+                            [op1.num] => 672
+                            [op1.opline_num] => 672
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => -1623339379
+                        )
+
+                    [81] => Array
+                        (
+                            [opcode] => 62
+                            [op1_type] => 1
+                            [op2_type] => 8
+                            [result_type] => 8
+                            [extended_value] => -1
+                            [lineno] => 49
+                            [opcode_name] => ZEND_RETURN
+                            [op1_type_name] => IS_CONST
+                            [op2_type_name] => IS_UNUSED
+                            [result_type_name] => IS_UNUSED
+                            [op1.literal] => 1
+                            [result.constant] => 0
+                            [result.var] => 0
+                            [result.num] => 0
+                            [result.opline_num] => 0
+                            [op1.constant] => 41
+                            [op1.var] => 41
+                            [op1.num] => 41
+                            [op1.opline_num] => 41
+                            [op2.constant] => 0
+                            [op2.var] => 0
+                            [op2.num] => 0
+                            [op2.opline_num] => 0
+                            [handler] => 179596904
+                        )
+
+                )
+
+            [last] => 82
+            [T] => 32
+            [live_range] => Array
+                (
+                    [0] => Array
+                        (
+                            [var] => 529
+                            [start] => 50
+                            [end] => 66
+                        )
+
+                    [1] => Array
+                        (
+                            [var] => 673
+                            [start] => 75
+                            [end] => 80
+                        )
+
+                )
+
+            [last_live_range] => 2
+            [try_catch_array] => 
+            [last_try_catch] => 0
+            [static_variables] => 
+            [filename] => C:\Users\dev\Desktop\ic71dump-opcodes\trial.php
+            [doc_comment] => 
+            [doc_comment_len] => 0
+            [line_start] => 1
+            [line_end] => 49
+            [early_binding] => -1
+            [cache_size] => 64
+            [vars] => Array
+                (
+                    [0] => before
+                    [1] => dirname
+                    [2] => path
+                    [3] => allphpfiles
+                    [4] => files
+                    [5] => file
+                    [6] => filename
+                    [7] => after
+                    [8] => class
+                )
+
+            [last_var] => 9
+            [prototype] => 
+            [scope] => 
+            [closure] => Array
+                (
+                )
+
+            [closure_report] => Array
+                (
+                    [declared_lambdas] => 0
+                    [dumped_closure_op_arrays] => 0
+                    [missing] => 0
+                )
+
+        )
+
+    [function_table] => Array
+        (
+        )
+
+    [class_table] => Array
+        (
+        )
+
+)
+
