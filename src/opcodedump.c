@@ -826,6 +826,7 @@ static void opcodedump_uninstall_ic_main_hook(void)
 static void *ic_lookup_desc(const zend_op_array *op_array);
 static int dasm_ic_committed_readable_ptr(const void *ptr);
 static int dasm_ic_key_material_for_index(const zend_op_array *op_array, zend_long op_index, zend_uchar *key_byte_out, uint32_t *key_dword_out);
+static void ic_decode_lazy_int_constants(zend_op_array *oa);
 #endif
 
 static zend_long dasm_index_from_address_base(uintptr_t raw, uintptr_t base, uint32_t last)
@@ -1000,6 +1001,56 @@ static void dasm_add_literal(zval *dst, const char *key, const zend_op_array *op
 
 	ZVAL_DUP(&literal, operand.zv);
 	add_assoc_zval(dst, key, &literal);
+}
+
+/*
+ * Resolve the name of a compiled variable (IS_CV operand).
+ *
+ * After pass_two an IS_CV operand holds the byte offset of the variable's slot in
+ * the call frame, i.e. ZEND_CALL_VAR_NUM(NULL, n) = (ZEND_CALL_FRAME_SLOT + n) * sizeof(zval).
+ * The variable index n is therefore recovered exactly, and the name is vars[n].
+ * Nothing is guessed from the operands in use (no "smallest CV seen" base).
+ */
+static void dasm_add_cv_name(zval *dst, const char *key, const zend_op_array *op_array, zend_uchar type, znode_op operand)
+{
+	uint32_t slot;
+	const char *name = NULL;
+	size_t name_len = 0;
+
+	if (type != IS_CV || op_array == NULL || op_array->vars == NULL || op_array->last_var == 0) {
+		return;
+	}
+
+	slot = operand.var / (uint32_t) sizeof(zval);
+	if (operand.var % sizeof(zval) != 0 || slot < (uint32_t) ZEND_CALL_FRAME_SLOT) {
+		return;
+	}
+	slot -= (uint32_t) ZEND_CALL_FRAME_SLOT;
+	if (slot >= (uint32_t) op_array->last_var) {
+		return;
+	}
+
+#ifdef PHP_WIN32
+	__try {
+		zend_string *var_name = op_array->vars[slot];
+		if (var_name != NULL) {
+			name = ZSTR_VAL(var_name);
+			name_len = ZSTR_LEN(var_name);
+		}
+	} __except (EXCEPTION_EXECUTE_HANDLER) {
+		name = NULL;
+		name_len = 0;
+	}
+#else
+	if (op_array->vars[slot] != NULL) {
+		name = ZSTR_VAL(op_array->vars[slot]);
+		name_len = ZSTR_LEN(op_array->vars[slot]);
+	}
+#endif
+
+	if (name != NULL) {
+		add_assoc_stringl(dst, key, (char *) name, name_len);
+	}
 }
 
 #ifdef PHP_WIN32
@@ -1712,6 +1763,10 @@ static void inline dasm_zend_op(zval *dst, const zend_op_array *op_array, const 
 	dasm_add_literal(dst, "op2.literal", op_array, src->op2_type, src->op2);
 	dasm_add_literal(dst, "result.literal", op_array, src->result_type, src->result);
 
+	dasm_add_cv_name(dst, "op1.cv_name", op_array, src->op1_type, src->op1);
+	dasm_add_cv_name(dst, "op2.cv_name", op_array, src->op2_type, src->op2);
+	dasm_add_cv_name(dst, "result.cv_name", op_array, src->result_type, src->result);
+
 	result_value = dasm_operand_value(op_array, raw_src, src->opcode, 3, src->result_type, src->result, result_constant);
 	op1_value = dasm_operand_value(op_array, raw_src, src->opcode, 1, src->op1_type, src->op1, op1_constant);
 	op2_value = dasm_operand_value(op_array, raw_src, src->opcode, 2, src->op2_type, src->op2, op2_constant);
@@ -2322,6 +2377,12 @@ void dasm_zend_op_array(zval *dst, const zend_op_array *src )
 		}
 	}
 
+#ifdef PHP_WIN32
+	/* Recover ionCube's run-time-biased integer constants on the exact op_array
+	 * that is about to be serialised (after any sentinel fixup resolved `src`). */
+	ic_decode_lazy_int_constants((zend_op_array *) src);
+#endif
+
 	assert(sizeof(zend_uchar) == sizeof(src->type));
 	add_assoc_long_ex(dst, ("type"), (sizeof("type")), src->type);
 
@@ -2680,6 +2741,101 @@ void dasm_zend_op_array(zval *dst, const zend_op_array *src )
  * hand-rolled approximation (fixed `last_literal + 1` XOR on IS_LONG constants of
  * CV/CONST/UNUSED opcodes) that missed every other encoded-constant shape.
  */
+
+/* Opcodes whose handler routes through the loader's lazy int-const decoder
+ * (sub_1000ACB0): the binary-op group 0x17..0x21, ZEND_ASSIGN (0x26), 0xA7. */
+static int ic_op_has_lazy_int_const(zend_uchar opcode)
+{
+    return (opcode >= 0x17 && opcode <= 0x21) || opcode == 0x26 || opcode == 0xA7;
+}
+
+/*
+ * Reproduce the loader's lazy integer-constant decode for an entire op_array at
+ * once, instead of lazily per executed opcode. ionCube stores integer constants
+ * of these opcodes biased by a single per-op_array key v6, and the real opcode
+ * handler (sub_1000ACB0) subtracts v6 from the literal the first time the opcode
+ * runs. We compute the same v6 from the ionCube descriptor and subtract it from
+ * every matching literal, so constants on never-executed branches are recovered
+ * too (which run-time decoding can never reach).
+ *
+ * desc = reserved[3], a1 = &desc[7]:
+ *   v5 = *(uint32*)desc[14];
+ *   v6 = (v5 & 1) ? desc[8]  + v5%10 + *(uint32*)desc[11] + desc[7] + 1
+ *                 : desc[10] + v5%9  + *(uint32*)desc[13] + desc[9] + 2;
+ *   real = raw - v6   for an IS_CONST op2 whose zval is IS_LONG.
+ * Bit 0x200000 of opline->lineno is the loader's "already decoded" marker; we set
+ * it so this is idempotent and so a later real execution of the op does not
+ * subtract v6 a second time. Descriptor fields are only populated after step1/
+ * step2, so this must run after the force-decode steps. Validated 14/14 across
+ * two independently ionCube-encoded files (both v5 branches; values 0..1000000
+ * and negatives).
+ */
+static void ic_decode_lazy_int_constants(zend_op_array *oa)
+{
+    const uint32_t *desc;
+    uint32_t v5 = 0;
+    uint32_t v6 = 0;
+    int have_v6 = 0;
+    zend_long i;
+
+    if (oa == NULL || oa->opcodes == NULL || oa->last <= 0 || oa->last >= 65536) {
+        return;
+    }
+    desc = (const uint32_t *) oa->reserved[3];
+    if (!dasm_ic_committed_readable_ptr(desc)) {
+        return;
+    }
+
+    __try {
+        uint32_t d7 = desc[7], d8 = desc[8], d9 = desc[9], d10 = desc[10];
+        uint32_t d11 = desc[11], d13 = desc[13], d14 = desc[14];
+        uint32_t p11 = 0, p13 = 0;
+
+        if (!dasm_ic_committed_readable_ptr((const void *)(uintptr_t) d14)) {
+            return;
+        }
+        v5 = *(const uint32_t *)(uintptr_t) d14;
+        if (v5 & 1u) {
+            if (dasm_ic_committed_readable_ptr((const void *)(uintptr_t) d11)) {
+                p11 = *(const uint32_t *)(uintptr_t) d11;
+            }
+            v6 = d8 + (v5 % 10u) + p11 + d7 + 1u;
+        } else {
+            if (dasm_ic_committed_readable_ptr((const void *)(uintptr_t) d13)) {
+                p13 = *(const uint32_t *)(uintptr_t) d13;
+            }
+            v6 = d10 + (v5 % 9u) + p13 + d9 + 2u;
+        }
+        have_v6 = 1;
+    } __except (EXCEPTION_EXECUTE_HANDLER) {
+        return;
+    }
+
+    if (!have_v6) {
+        return;
+    }
+
+    for (i = 0; i < (zend_long) oa->last; ++i) {
+        zend_op *op = &oa->opcodes[i];
+        __try {
+            /* The stored opcode byte is XOR-encoded; decode it (as the loader's
+             * dispatcher does) before matching it against the decode range. */
+            zend_uchar real_opcode = dasm_ic_display_opcode(oa, op, op->opcode);
+            if (!ic_op_has_lazy_int_const(real_opcode)) {
+                continue;
+            }
+            if (op->op2_type != IS_CONST || (op->lineno & 0x200000u) != 0) {
+                continue;  /* not a const operand, or already decoded */
+            }
+            if (op->op2.zv == NULL || Z_TYPE_P(op->op2.zv) != IS_LONG) {
+                continue;
+            }
+            Z_LVAL_P(op->op2.zv) = (zend_long)(int32_t)((uint32_t) Z_LVAL_P(op->op2.zv) - v6);
+            op->lineno |= 0x200000u;
+        } __except (EXCEPTION_EXECUTE_HANDLER) {
+        }
+    }
+}
 
 static void ic_force_decode_op_array(zend_op_array *oa, uintptr_t loader_base)
 {

@@ -4,3 +4,14 @@ build/php-7.1.33-devel-VC14-x86/
 # Local scratch / comparison artifacts
 *.baseline
 *.orig.bak
+
+# IDA Pro database artifacts (created when loader is opened in IDA)
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.i64
+
+# local formula-validation fixture (plaintext + its encoded output live outside)
+ic_formula_test.php
