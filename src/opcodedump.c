@@ -1213,12 +1213,22 @@ static zend_uchar dasm_ic_display_opcode(const zend_op_array *op_array, const ze
 	return decoded;
 }
 
+/*
+ * ionCube stores jump operands biased and lets the loader's lazy handler
+ * (sub_1000ADC0) restore the real target the first time the jump executes.
+ * A static dump therefore MUST run the same remap, otherwise every not-yet-
+ * executed jump points a few oplines past its real target. Enabled by
+ * default; set OPCODEDUMP_IC_REMAP_JUMPS=0 only to inspect the raw operands.
+ */
 static int ic_jump_remap_enabled(void)
 {
 	char value[16];
 	DWORD n = GetEnvironmentVariableA("OPCODEDUMP_IC_REMAP_JUMPS", value, sizeof(value));
 
-	if (n == 0 || n >= sizeof(value)) {
+	if (n == 0) {
+		return 1;
+	}
+	if (n >= sizeof(value)) {
 		return 0;
 	}
 	if (value[0] == '0' || value[0] == 'n' || value[0] == 'N') {
