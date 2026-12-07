@@ -1,48 +1,58 @@
 @echo off
 setlocal
 :: ----------------------------------------------------------------
-:: build.bat  — recompile php_opcodedump.dll  (PHP 7.1.33 NTS x86)
+:: build.bat  -- recompile php_opcodedump.dll  (PHP 7.1.33 NTS x86)
+::
+:: Self-contained: builds against the PHP 7.1.33 NTS VC14 x86 development
+:: pack bundled under this folder (build\php-7.1.33-devel-VC14-x86\).
+:: That dev pack ships pre-generated headers and php7.lib, and already
+:: carries PHP_COMPILER_ID="VC14", so the resulting module's build id
+:: matches the VC14 runtime php7.dll with no config patching required.
 ::
 :: Requirements:
-::   Visual Studio Build Tools 2017 (VC15) with x86 native tools
-::     (VC15 runtime is compatible with PHP 7.1 on Windows 10/11)
-::   PHP 7.1.33 source tree at:
-::     C:\Users\sabin\Desktop\php_v1_dump\php-7.1.33-src
-::   (Headers and php7.lib are taken from there automatically)
+::   Visual C++ build tools with x86 native tools (vcvars32.bat).
+::   The toolset version does not matter: the module build id comes from
+::   the dev pack's config.w32.h (VC14), not from the compiler in use.
 :: ----------------------------------------------------------------
 set SCRIPT_DIR=%~dp0
 set SRC=%SCRIPT_DIR%..\src
 set OUT=%SCRIPT_DIR%out
-set PHP_SRC=C:\Users\sabin\Desktop\dump+opcodes\clean-php7133\src\php-7.1.33-src
-set PHP_INC=%PHP_SRC%
-set PHP_LIB=%PHP_SRC%\Release
+set DEVPACK=%SCRIPT_DIR%php-7.1.33-devel-VC14-x86
+set INC=%DEVPACK%\include
+set LIB=%DEVPACK%\lib
 
-if not exist "%PHP_SRC%\main\php.h" (
-    echo ERROR: PHP 7.1.33 source not found at %PHP_SRC%\main\php.h
-    echo        Check that php-7.1.33-src is in the expected location.
+:: Locate vcvars32.bat (edit VCVARS if your install lives elsewhere).
+set VCVARS=C:\BuildTools\VC\Auxiliary\Build\vcvars32.bat
+
+if not exist "%INC%\main\php.h" (
+    echo ERROR: dev pack headers not found at %INC%\main\php.h
+    echo        Download php-devel-pack-7.1.33-nts-Win32-VC14-x86.zip from
+    echo        https://windows.php.net/downloads/releases/archives/
+    echo        and extract it so that %DEVPACK% exists.
     exit /b 1
 )
-
-if not exist "%PHP_LIB%\php7.lib" (
-    echo ERROR: php7.lib not found at %PHP_LIB%\php7.lib
+if not exist "%LIB%\php7.lib" (
+    echo ERROR: php7.lib not found at %LIB%\php7.lib
+    exit /b 1
+)
+if not exist "%VCVARS%" (
+    echo ERROR: vcvars32.bat not found at %VCVARS%
+    echo        Edit the VCVARS variable in this script to point at your install.
     exit /b 1
 )
 
 if not exist "%OUT%" mkdir "%OUT%"
 
-call "C:\BuildTools\VC\Auxiliary\Build\vcvars32.bat" > nul 2>&1
-if errorlevel 1 (
-    echo ERROR: vcvars32.bat not found. Install Visual Studio Build Tools 2017.
-    exit /b 1
-)
+call "%VCVARS%" > nul 2>&1
+if errorlevel 1 ( echo ERROR: vcvars32.bat failed. & exit /b 1 )
 
 echo [1/2] Compiling opcodedump.c ...
 cl.exe /nologo /c /MD /O2 /W3 /wd4996 ^
     /DWIN32 /D_WINDOWS /DZEND_WIN32=1 /DPHP_WIN32=1 ^
     /DCOMPILE_DL_OPCODEDUMP /DZEND_DEBUG=0 ^
     /D_USE_32BIT_TIME_T=1 ^
-    /I"%PHP_INC%" /I"%PHP_INC%\main" /I"%PHP_INC%\Zend" ^
-    /I"%PHP_INC%\TSRM" /I"%PHP_INC%\win32" /I"%PHP_INC%\ext" ^
+    /I"%INC%" /I"%INC%\main" /I"%INC%\Zend" ^
+    /I"%INC%\TSRM" /I"%INC%\win32" /I"%INC%\ext" ^
     /Fo"%OUT%\opcodedump.obj" ^
     "%SRC%\opcodedump.c"
 if errorlevel 1 ( echo ERROR: Compilation failed. & exit /b 1 )
@@ -50,7 +60,7 @@ if errorlevel 1 ( echo ERROR: Compilation failed. & exit /b 1 )
 echo [2/2] Linking php_opcodedump.dll ...
 link.exe /nologo /DLL ^
     /OUT:"%OUT%\php_opcodedump.dll" ^
-    /LIBPATH:"%PHP_LIB%" ^
+    /LIBPATH:"%LIB%" ^
     "%OUT%\opcodedump.obj" ^
     php7.lib
 if errorlevel 1 ( echo ERROR: Linking failed. & exit /b 1 )

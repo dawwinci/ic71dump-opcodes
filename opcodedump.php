@@ -574,7 +574,6 @@ function operand_ir(array $opcode, $prefix)
     foreach (array(
         'jump_target',
         'jump_target_raw',
-        'jump_target_line_gap',
         'jump_target_source',
         'raw_u32',
         'ioncube_has_desc',
@@ -713,7 +712,7 @@ function opcode_jump_targets_raw(array $opcode, $index = null)
     })));
 }
 
-// PHP 7.2 extended_value semantics per opcode (zend_compile.h)
+// PHP 7.1 extended_value semantics per opcode (zend_compile.h)
 function decode_extended_value($opcodeName, $extVal)
 {
     if ($extVal === null) {
@@ -957,7 +956,7 @@ function build_decompile_sites(array $opcodes)
     return $sites;
 }
 
-// PHP 7.2 fn_flags bitmask — zend_compile.h
+// PHP 7.1 fn_flags bitmask — zend_compile.h
 // ZEND_ACC_STATIC=0x01 ABSTRACT=0x02 FINAL=0x04 PUBLIC=0x100 PROTECTED=0x200 PRIVATE=0x400
 // ZEND_ACC_VARIADIC=0x1000000 RETURN_REFERENCE=0x4000000 HAS_RETURN_TYPE=0x40000000
 function decode_fn_flags($flags)
@@ -984,7 +983,7 @@ function decode_fn_flags($flags)
     );
 }
 
-// PHP 7.2 ce_flags bitmask — zend_compile.h
+// PHP 7.1 ce_flags bitmask — zend_compile.h
 // ZEND_ACC_FINAL=0x04 IMPLICIT_ABSTRACT=0x10 EXPLICIT_ABSTRACT=0x20
 // ZEND_ACC_INTERFACE=0x40 ZEND_ACC_TRAIT=0x80 ZEND_ACC_ANON_CLASS=0x100
 function decode_ce_flags($flags)
@@ -1000,7 +999,7 @@ function decode_ce_flags($flags)
     );
 }
 
-// PHP 7.2 property flags — same visibility bits as fn_flags, plus ZEND_ACC_STATIC=0x01
+// PHP 7.1 property flags — same visibility bits as fn_flags, plus ZEND_ACC_STATIC=0x01
 function decode_property_flags($flags)
 {
     $flags = (int)$flags;
@@ -1021,7 +1020,7 @@ function arg_info_ir($argInfoArray, $numArgs, $requiredNumArgs)
         return array();
     }
 
-    // PHP 7.2 type codes from zend_types.h
+    // PHP 7.1 type codes from zend_types.h
     $typeCodes = array(
         1 => 'null', 2 => 'false', 3 => 'bool', 4 => 'int',
         5 => 'float', 6 => 'string', 7 => 'array', 8 => 'object', 13 => 'bool',
@@ -1883,7 +1882,6 @@ function runtime_operand_ir(array $opcode, $prefix, $cvBase = null, array $vars 
     foreach (array(
         'jump_target',
         'jump_target_raw',
-        'jump_target_line_gap',
         'jump_target_source',
         'raw_u32',
         'ioncube_has_desc',

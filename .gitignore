@@ -1,0 +1,6 @@
+# Third-party PHP development pack (download, see build/build.bat)
+build/php-7.1.33-devel-VC14-x86/
+
+# Local scratch / comparison artifacts
+*.baseline
+*.orig.bak

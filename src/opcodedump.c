@@ -146,20 +146,8 @@ void dasm_zend_arg_info(zval * dst, const zend_arg_info *src )
 	add_assoc_bool_ex(dst, ("is_variadic"), (sizeof("is_variadic")), src->is_variadic ? 1 : 0);
 }
 
-void dasm_zend_uint_array(zval *dst, const uint32_t *src )
-{
-	int len = sizeof(src)/sizeof(uint32_t);
-
-	if (len > 0) {
-		int i;
-
-		for (i = 0; i < len; i++ ) {
-			add_next_index_long(dst, src[i]);
-		}
-	}
-
-}
-
+/* (removed dasm_zend_uint_array: unused, and `sizeof(src)/sizeof(uint32_t)` computed
+ * sizeof(pointer) rather than an element count.) */
 
 static const char *dasm_znode_type_name(zend_uchar type)
 {
@@ -856,40 +844,16 @@ static zend_long dasm_index_from_address_base(uintptr_t raw, uintptr_t base, uin
 	return (zend_long) ((raw - base) / sizeof(zend_op));
 }
 
-#ifdef PHP_WIN32
-static zend_long dasm_ic_line_gap_jump_target(const zend_op_array *op_array, zend_long current_index)
-{
-	zend_long i;
-	uint32_t prev_line;
-
-	if (op_array == NULL || op_array->opcodes == NULL || current_index < 0 || current_index + 2 >= (zend_long) op_array->last) {
-		return -1;
-	}
-
-	prev_line = op_array->opcodes[current_index + 1].lineno & ~0x600000u;
-	if (prev_line == 0) {
-		return -1;
-	}
-
-	for (i = current_index + 2; i < (zend_long) op_array->last; ++i) {
-		uint32_t line = op_array->opcodes[i].lineno & ~0x600000u;
-		if (line == 0) {
-			continue;
-		}
-		if (line > prev_line + 1) {
-			return i;
-		}
-		prev_line = line;
-	}
-
-	return -1;
-}
-#endif
-
+/*
+ * ionCube does NOT obfuscate jump targets: its protection layers (opcodes-pointer
+ * hiding, per-opcode byte XOR, per-IS_CONST-operand value XOR) never touch a jump
+ * operand, so jmp_addr is the genuine target produced by the Zend compiler's
+ * pass_two. The target is recovered exactly by converting the pointer (32-bit) or
+ * relative offset (64-bit) back to an opline index -- no heuristic is involved.
+ */
 typedef struct _dasm_jump_target_info {
 	zend_long target_index;
 	zend_long raw_target_index;
-	zend_long line_gap_target;
 	const char *source;
 	uintptr_t raw_operand;
 #ifdef PHP_WIN32
@@ -908,7 +872,6 @@ static void dasm_compute_jump_target_info(dasm_jump_target_info *info, const zen
 	memset(info, 0, sizeof(*info));
 	info->target_index = -1;
 	info->raw_target_index = -1;
-	info->line_gap_target = -1;
 	info->source = "none";
 	info->raw_operand = (uintptr_t) operand.var;
 #ifdef PHP_WIN32
@@ -932,13 +895,15 @@ static void dasm_compute_jump_target_info(dasm_jump_target_info *info, const zen
 		info->source = "abs_ptr-opcodes_base";
 	}
 #else
-	{
-		const zend_op *target = ((const zend_op *) ((const char *) &operand + operand.jmp_offset));
-		info->raw_operand = (uintptr_t) operand.jmp_offset;
+	/* 64-bit: jmp_offset is a byte offset relative to the *opline*, not to the
+	 * (stack-copied) znode_op argument. */
+	info->raw_operand = (uintptr_t) operand.jmp_offset;
+	if (opline != NULL) {
+		const zend_op *target = (const zend_op *) ((const char *) opline + (int32_t) operand.jmp_offset);
 		if (target >= op_array->opcodes && target < (op_array->opcodes + op_array->last)) {
 			info->raw_target_index = (zend_long) (target - op_array->opcodes);
 			info->target_index = info->raw_target_index;
-			info->source = "relative_offset-from_operand";
+			info->source = "relative_offset-from_opline";
 		}
 	}
 #endif
@@ -953,14 +918,6 @@ static void dasm_compute_jump_target_info(dasm_jump_target_info *info, const zen
 				info->ic_flag = flags[current_index];
 			}
 			dasm_ic_key_material_for_index(op_array, current_index, &info->ic_key_byte, &info->ic_key_dword);
-
-			if (opcode == ZEND_JMPZ && operand_index == 2) {
-				info->line_gap_target = dasm_ic_line_gap_jump_target(op_array, current_index);
-				if (info->line_gap_target >= 0) {
-					info->target_index = info->line_gap_target;
-					info->source = "ioncube_line_gap";
-				}
-			}
 		}
 	} __except (EXCEPTION_EXECUTE_HANDLER) {
 	}
@@ -988,6 +945,9 @@ static zend_long dasm_operand_value(const zend_op_array *op_array, const zend_op
 		return constant_index;
 	}
 
+	/* Report the raw znode value unchanged. Even for IS_UNUSED operands it can be
+	 * meaningful (e.g. the argument number in ZEND_SEND_* / ZEND_RECV*, BRK/CONT
+	 * nesting), so it must not be normalised away. */
 	return (zend_long) operand.var;
 }
 
@@ -997,7 +957,7 @@ static void dasm_add_jump_target_meta(zval *dst, const char *prefix, const zend_
 	char key[96];
 
 	dasm_compute_jump_target_info(&info, op_array, opline, opcode, operand_index, operand);
-	if (info.target_index < 0 && info.raw_target_index < 0 && info.line_gap_target < 0) {
+	if (info.target_index < 0 && info.raw_target_index < 0) {
 		return;
 	}
 
@@ -1005,8 +965,6 @@ static void dasm_add_jump_target_meta(zval *dst, const char *prefix, const zend_
 	add_assoc_long_ex(dst, key, strlen(key) + 1, info.target_index);
 	snprintf(key, sizeof(key), "%s.jump_target_raw", prefix);
 	add_assoc_long_ex(dst, key, strlen(key) + 1, info.raw_target_index);
-	snprintf(key, sizeof(key), "%s.jump_target_line_gap", prefix);
-	add_assoc_long_ex(dst, key, strlen(key) + 1, info.line_gap_target);
 	snprintf(key, sizeof(key), "%s.jump_target_source", prefix);
 	add_assoc_string_ex(dst, key, strlen(key) + 1, (char *) info.source);
 	snprintf(key, sizeof(key), "%s.raw_u32", prefix);
@@ -1842,7 +1800,7 @@ static void inline dasm_HashTable(zval *dst, HashTable *src)
 
 	ZEND_HASH_FOREACH_KEY_VAL(src, num_key, key, val) {
 		zval zv;
-		ZVAL_COPY_VALUE(&zv, val);
+		ZVAL_COPY(&zv, val);   /* take a real reference: the op_array keeps owning its copy */
 		if (key) {
 			add_assoc_zval_ex(dst, ZSTR_VAL(key), ZSTR_LEN(key) + 1, &zv);
 		} else {
@@ -2318,7 +2276,12 @@ void dasm_zend_op_array(zval *dst, const zend_op_array *src )
 	/* ionCube protection: sentinel op_arrays have opcodes field = small odd integer (1,3,5,7).
 	 * reserved[3] → 80-byte ionCube descriptor → [offset 76] fn_ptr → [offset 40] real zend_op_array. */
 	zend_op_array _ic_fixup;
-	if (src && src->opcodes && ((uintptr_t)(src->opcodes) & 3)) {
+
+	if (src == NULL) {
+		return;  /* failed compile: nothing to serialise */
+	}
+
+	if (src->opcodes && ((uintptr_t)(src->opcodes) & 3)) {
 		const zend_op_array *_real = NULL;
 		void *_ic_desc = NULL;
 #ifdef PHP_WIN32
@@ -2708,73 +2671,15 @@ void dasm_zend_op_array(zval *dst, const zend_op_array *src )
 #define IC_STEP2_RVA       0x5DE80u   /* sub_1005DE80 */
 #define IC_STEP3_RVA       0x5DC30u   /* sub_1005DC30: const operand decode via descriptor flags */
 
-static void ic_decode_const_operand_literal(zend_op_array *oa, znode_op operand, uint8_t *decoded_literals, uint32_t xor_key)
-{
-    zend_long literal_index;
-    zval *literal;
-
-    if (oa == NULL || decoded_literals == NULL || operand.zv == NULL) {
-        return;
-    }
-
-    literal_index = dasm_literal_index(oa, operand.zv);
-    if (literal_index < 0 || decoded_literals[literal_index]) {
-        return;
-    }
-
-    literal = &oa->literals[literal_index];
-    if (Z_TYPE_P(literal) != IS_LONG) {
-        return;
-    }
-
-    __try {
-        Z_LVAL_P(literal) = (zend_long) ((uint32_t) Z_LVAL_P(literal) ^ xor_key);
-        decoded_literals[literal_index] = 1;
-    } __except(EXCEPTION_EXECUTE_HANDLER) {
-    }
-}
-
-static void ic_decode_marked_const_literals(zend_op_array *oa)
-{
-    uint8_t *decoded_literals;
-    zend_long i;
-    uint32_t xor_key;
-    DWORD old_protect = 0;
-    int unlocked = 0;
-
-    if (oa == NULL || oa->opcodes == NULL || oa->literals == NULL ||
-        oa->last <= 0 || oa->last_literal <= 0 ||
-        oa->last >= 65536 || oa->last_literal >= 65536) {
-        return;
-    }
-
-    decoded_literals = (uint8_t *) ecalloc((size_t) oa->last_literal, sizeof(uint8_t));
-    if (decoded_literals == NULL) {
-        return;
-    }
-
-    xor_key = (uint32_t) oa->last_literal + 1u;
-
-    unlocked = VirtualProtect((LPVOID) oa->literals, (SIZE_T) oa->last_literal * sizeof(zval), PAGE_EXECUTE_READWRITE, &old_protect);
-    if (!unlocked) {
-        unlocked = VirtualProtect((LPVOID) oa->literals, (SIZE_T) oa->last_literal * sizeof(zval), PAGE_READWRITE, &old_protect);
-    }
-
-    for (i = 0; i < (zend_long) oa->last; ++i) {
-        zend_op *opline = &oa->opcodes[i];
-
-        if (opline->op1_type == IS_CV &&
-            opline->op2_type == IS_CONST &&
-            opline->result_type == IS_UNUSED) {
-            ic_decode_const_operand_literal(oa, opline->op2, decoded_literals, xor_key);
-        }
-    }
-
-    if (unlocked) {
-        VirtualProtect((LPVOID) oa->literals, (SIZE_T) oa->last_literal * sizeof(zval), old_protect, &old_protect);
-    }
-    efree(decoded_literals);
-}
+/*
+ * Const-operand decode is done by ionCube's own routine (IC_STEP3 / sub_1005DC30),
+ * invoked from ic_force_decode_op_array. For every opcode flagged in the descriptor's
+ * per-opcode flag array it XORs each IS_CONST op1/op2 value with the authentic key
+ * stream (key_table[descriptor[1]][op_index] | 1) -- the exact inverse of the encoder
+ * -- and clears the flag, so it is safe to run once per op_array. This replaces a
+ * hand-rolled approximation (fixed `last_literal + 1` XOR on IS_LONG constants of
+ * CV/CONST/UNUSED opcodes) that missed every other encoded-constant shape.
+ */
 
 static void ic_force_decode_op_array(zend_op_array *oa, uintptr_t loader_base)
 {
@@ -2790,9 +2695,10 @@ static void ic_force_decode_op_array(zend_op_array *oa, uintptr_t loader_base)
     typedef int (__fastcall *fn_t)(void *ecx_this);
     fn_t step1 = (fn_t)(loader_base + IC_STEP1_RVA);
     fn_t step2 = (fn_t)(loader_base + IC_STEP2_RVA);
-    __try { step1(oa); } __except(EXCEPTION_EXECUTE_HANDLER) {}
-    __try { step2(oa); } __except(EXCEPTION_EXECUTE_HANDLER) {}
-    ic_decode_marked_const_literals(oa);
+    fn_t step3 = (fn_t)(loader_base + IC_STEP3_RVA);
+    __try { step1(oa); } __except(EXCEPTION_EXECUTE_HANDLER) {}  /* commit reserved opcode pages           */
+    __try { step2(oa); } __except(EXCEPTION_EXECUTE_HANDLER) {}  /* decode opcodes pointer + op_array->last */
+    __try { step3(oa); } __except(EXCEPTION_EXECUTE_HANDLER) {}  /* authentic IS_CONST operand decode       */
 
     if (!oa->reserved[2] && saved_desc) {
         __try {
@@ -3097,7 +3003,9 @@ PHP_FUNCTION(dasm_file)
 	if (zend_parse_parameters(ZEND_NUM_ARGS() TSRMLS_CC, "s", &filename, &filename_len) == FAILURE) {
 		return;
 	}
-	if (!filename_len) RETVAL_FALSE;
+	if (!filename_len) {
+		RETURN_FALSE;
+	}
 
 	zend_op_array *op_array = NULL;
 
@@ -3211,6 +3119,9 @@ PHP_FUNCTION(dasm_string)
 	char *eval_name = zend_make_compiled_string_description("runtime-created function" TSRMLS_CC);
 
 	op_array = compile_string(code, eval_name TSRMLS_CC);
+	if (eval_name != NULL) {
+		efree(eval_name);
+	}
 
 	array_init(return_value);
 
